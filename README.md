@@ -221,7 +221,7 @@ references, and the approach to sharing workflows across projects.
 
 #### Questions?
 
-Send us a message over http://qdev.tech .
+Send us a message over https://blondelseumo.github.io/contact.html
 
 <hr>
 
