@@ -1,0 +1,4207 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<title>JustFans - Premium Content Creators SaaS platform | Docs</title>
+
+	<!-- Meta -->
+	<meta charset="utf-8">
+	<meta http-equiv="X-UA-Compatible" content="IE=edge">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+	<meta name="author" content="Qdev Techs">
+	<meta name="description" content="Bootstrap based documentation template">
+	<meta name="keywords" content="bootstrap,documentation,template">
+
+	<link rel="shortcut icon" href="assets/images/logo-square-colored-radius.png" type="image/x-icon">
+
+	<!-- Google Font -->
+	<link href="https://fonts.googleapis.com/css?family=Poppins:300,400,500,600,700&display=swap" rel="stylesheet">
+
+	<!-- FontAwesome JS-->
+	<script defer src="assets/fontawesome/js/all.min.js"></script>
+
+	<!-- Plugins CSS -->
+	<link rel="stylesheet" href="assets/plugins/highlight/atom-one-dark.min.css">
+	<link rel="stylesheet" href="assets/plugins/simplelightbox/simple-lightbox.min.css">
+
+	<!-- Theme CSS -->
+	<link id="theme-style" rel="stylesheet" href="assets/css/theme.css">
+
+
+	<script>
+		docsConfig = {
+			initSidebar: true,
+		}
+	</script>
+
+</head>
+
+<body class="docs-page">
+<header class="header fixed-top">
+	<div class="branding docs-branding">
+		<div class="container-fluid position-relative py-2">
+			<div class="docs-logo-wrapper">
+				<button id="docs-sidebar-toggler" class="docs-sidebar-toggler docs-sidebar-visible me-2 d-xl-none" type="button">
+					<span></span>
+					<span></span>
+					<span></span>
+				</button>
+				<div class="site-logo">
+					<a class="navbar-brand" href="index.html">
+						<img class="logo-icon me-2" src="assets/images/logo-square-colored-radius.png" alt="logo">
+						<span class="logo-text"><span class="text-alt">Just</span>Fans</span>
+					</a>
+				</div>
+			</div><!--//docs-logo-wrapper-->
+			<div class="docs-top-utilities d-flex justify-content-end align-items-center">
+				<div class="top-search-box d-none d-lg-flex">
+					<form class="search-form">
+						<input type="text" id="search-input" placeholder="Search the docs..." name="search" class="form-control search-input">
+						<button type="submit" class="btn search-btn" value="Search"><i class="fas fa-search"></i></button>
+					</form>
+					<!-- Bootstrap 5 styled dropdown for search results -->
+					<ul id="search-results" class="list-unstyled mt-2" style="display:none; position: absolute; background-color: white; box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2); width: 100%;"></ul>
+				</div>
+				<ul class="social-list list-inline mx-md-3 mx-lg-5 mb-0 d-none d-lg-flex">
+					<li class="list-inline-item"><a href="https://github.com/theqdev"><i class="fa-brands fa-github fa-fw"></i></a></li>
+					<li class="list-inline-item"><a href="https://x.com/Qwebdev"><i class="fa-brands fa-x-twitter fa-fw"></i></a></li>
+					<li class="list-inline-item"><a href="https://www.facebook.com/qwebdev"><i class="fa-brands fa-facebook-f fa-fw"></i></a></li>
+				</ul><!--//social-list-->
+				<a href="https://qdev.tech/product/justfans/" class="btn btn-primary d-none d-lg-flex" target="_blank">Buy JustFans</a>
+			</div><!--//docs-top-utilities-->
+		</div><!--//container-->
+	</div><!--//branding-->
+</header><!--//header-->
+
+
+<div class="docs-wrapper">
+	<div id="docs-sidebar" class="docs-sidebar">
+
+		<nav id="docs-nav" class="docs-nav navbar">
+			<ul class="section-items list-unstyled nav flex-column pb-3">
+
+				<!-- Introduction -->
+				<li class="nav-item section-title">
+					<a class="nav-link scrollto" href="#introduction">
+						<span class="theme-icon-holder me-2"><i class="fas fa-map-signs"></i></span>
+						Introduction
+					</a>
+				</li>
+
+				<!-- Requirements -->
+				<li class="nav-item section-title mt-3">
+					<a class="nav-link scrollto" href="#requirements">
+						<span class="theme-icon-holder me-2"><i class="fas fa-tasks"></i></span>
+						Requirements
+					</a>
+				</li>
+
+				<!-- Installation -->
+				<li class="nav-item section-title mt-3">
+					<a class="nav-link scrollto" href="#installation">
+						<span class="theme-icon-holder me-2"><i class="fas fa-arrow-down"></i></span>
+						Installation
+					</a>
+				</li>
+				<!-- Sub-items for Installation -->
+				<li class="nav-item ms-4">
+					<a class="nav-link scrollto" href="#files-setup">Files Setup</a>
+				</li>
+				<li class="nav-item ms-4">
+					<a class="nav-link scrollto" href="#database-setup">Database Setup</a>
+				</li>
+				<li class="nav-item ms-4">
+					<a class="nav-link scrollto" href="#installer">Installer</a>
+				</li>
+
+				<!-- Configuration -->
+				<li class="nav-item section-title mt-3">
+					<a class="nav-link scrollto" href="#configuration">
+						<span class="theme-icon-holder me-2"><i class="fas fa-cogs"></i></span>
+						Configuration
+					</a>
+				</li>
+				<!-- Sub-items for Configuration -->
+				<li class="nav-item ms-4">
+					<a class="nav-link scrollto" href="#payments">Payments</a>
+				</li>
+				<li class="nav-item ms-4">
+					<a class="nav-link scrollto" href="#withdrawals">Withdrawals</a>
+				</li>
+
+
+				<li class="nav-item ms-4">
+					<a class="nav-link scrollto" href="#crons">Crons setup</a>
+				</li>
+				<li class="nav-item ms-4">
+					<a class="nav-link scrollto" href="#queue">Queue</a>
+				</li>
+				<li class="nav-item ms-4">
+					<a class="nav-link scrollto" href="#emails">Emails</a>
+				</li>
+				<li class="nav-item ms-4">
+					<a class="nav-link scrollto" href="#websockets">Websockets</a>
+				</li>
+				<li class="nav-item ms-4">
+					<a class="nav-link scrollto" href="#storage">Storage</a>
+				</li>
+				<li class="nav-item ms-4">
+					<a class="nav-link scrollto" href="#gif-picker">GIF picker</a>
+				</li>
+				<li class="nav-item ms-4">
+					<a class="nav-link scrollto" href="#video-transcoding">Video transcoding</a>
+				</li>
+				<li class="nav-item ms-4">
+					<a class="nav-link scrollto" href="#streaming">Live streaming</a>
+				</li>
+				<li class="nav-item ms-4">
+					<a class="nav-link scrollto" href="#captcha">Captcha</a>
+				</li>
+				<li class="nav-item ms-4">
+					<a class="nav-link scrollto" href="#geo-blocking">GEO-Blocking</a>
+				</li>
+				<li class="nav-item ms-4">
+					<a class="nav-link scrollto" href="#social-login">Social login</a>
+				</li>
+				<li class="nav-item ms-4">
+					<a class="nav-link scrollto" href="#ai">AI</a>
+				</li>
+				<li class="nav-item ms-4">
+					<a class="nav-link scrollto" href="#spotify">Spotify</a>
+				</li>
+				<li class="nav-item ms-4">
+					<a class="nav-link scrollto" href="#referrals">Referrals</a>
+				</li>
+				<li class="nav-item ms-4">
+					<a class="nav-link scrollto" href="#conversion-tracking">Conversion tracking</a>
+				</li>
+				<li class="nav-item ms-4">
+					<a class="nav-link scrollto" href="#ageverif">Age verification</a>
+				</li>
+				<li class="nav-item ms-4">
+					<a class="nav-link scrollto" href="#media-moderation">Media moderation</a>
+				</li>
+				<li class="nav-item ms-4">
+					<a class="nav-link scrollto" href="#translations">Languages</a>
+				</li>
+
+				<!-- Admin panel -->
+				<li class="nav-item section-title mt-3">
+					<a class="nav-link scrollto" href="#admin">
+						<span class="theme-icon-holder me-2"><i class="fas fa-user-cog"></i></span>
+						Admin panel
+					</a>
+				</li>
+
+				<!-- Update -->
+				<li class="nav-item section-title mt-3">
+					<a class="nav-link scrollto" href="#update">
+						<span class="theme-icon-holder me-2"><i class="fas fa-redo-alt"></i></span>
+						Update
+					</a>
+				</li>
+
+				<!-- FAQ -->
+				<li class="nav-item section-title mt-3">
+					<a class="nav-link scrollto" href="#faq">
+						<span class="theme-icon-holder me-2"><i class="fas fa-question-circle"></i></span>
+						FAQ
+					</a>
+				</li>
+
+
+
+			</ul>
+		</nav>
+
+
+		<!--		old -->
+	</div><!--//docs-sidebar-->
+
+	<div class="docs-content">
+		<div class="container">
+
+			<!-- ===============================
+            Introduction
+       ================================ -->
+			<article class="docs-article" id="introduction">
+				<header class="docs-header">
+					<h1 class="docs-heading">Introduction <span class="docs-time" id="last-updated-label">Last updated: 3 days ago</span></h1>
+				</header>
+
+				<section class="docs-section">
+					<!--					<h2 class="pt-2 section-header">-->
+					<!--						<span class="doc-index-label">1.</span> Getting started-->
+					<!--					</h2>-->
+					<p>
+						Thanks for checking out the documentation of our
+						<a href="https://codecanyon.net/item/justfans-premium-content-creators-saas-platform/35154898" target="_blank"><span class="appNameLabel">JustFans</span></a> product. Here you'll find about everything you need in order to get started with launching your app.
+					</p>
+					<p>
+						If you are not familiar with the terms or the techstack or if you don't have the time to install and configure the application, we cand handle the installation <a href="https://qdev.tech/services" target="_blank">services</a> for an additional fee.
+					</p>
+				</section>
+			</article>
+			<!--//article-->
+
+
+			<!-- ===============================
+                 Requirements
+            ================================ -->
+			<article class="docs-article" id="requirements">
+				<header class="docs-header">
+					<h1 class="docs-heading">Requirements</h1>
+				</header>
+
+				<section class="docs-section" id="server-requirements">
+<!--					<h2 class="section-heading">Server requirements</h2>-->
+					<p>Before proceeding with the installation, please make sure your instance meets the following criteria.</p>
+					<!-- Compact the main requirements into a table -->
+					<div class="table-responsive mb-4">
+						<table class="table table-bordered">
+							<thead class="theme-bg-light">
+							<tr>
+								<th scope="col">Requirement</th>
+								<th scope="col">Minimum Version / Details</th>
+							</tr>
+							</thead>
+							<tbody>
+							<tr>
+								<td>Webserver</td>
+								<td>Apache (with <code>mod_rewrite</code>), Nginx, or Litespeed</td>
+							</tr>
+							<tr>
+								<td>Database</td>
+								<td>MySQL 5.7.7+ or MariaDB 10.3.17+ (with <code>PHP-PDO/mysqlnd</code> driver)</td>
+							</tr>
+							<tr>
+								<td>PHP Version</td>
+								<td>PHP &ge; 8.3</td>
+							</tr>
+							<tr>
+								<td>PHP Extensions</td>
+								<td>
+									BCMath, Ctype, Fileinfo, JSON, Mbstring, OpenSSL,<br>
+									PDO, Tokenizer, XML, cURL, exif, GD, intl
+								</td>
+							</tr>
+							<tr>
+								<td>PHP Functions</td>
+								<td>
+									symlink, readlink
+								</td>
+							</tr>
+							</tbody>
+						</table>
+					</div>
+
+					<p>Use PHP 8.3 or newer with the listed extensions for the website, CLI/cron, spawned processes, and queue workers. Your hosting panel may select website and CLI PHP separately. The supplied package includes dependencies and compiled assets; no Composer or Node build is required on your server.</p>
+
+					<ol class="text-muted small">
+						<li>Nginx requires a vhost similar to the default <a href="https://laravel.com/framework/docs/13.x/deployment#nginx" target="_blank">laravel</a> one.</li>
+						<li>The script can ran on pretty much everything, but for hosting, we usually recommend <a href="https://m.do.co/c/dec4efd6a4d7" target="_blank">DigitalOcean</a> servers.</li>
+						<li>If having less tech experience, we strongly recommend using a panel-based server. EG: cPanel/Cyberpanel.</li>
+					</ol>
+
+					<!-- The commented-out "General notes" portion remains unchanged -->
+					<!--
+                    <div>
+                      ...
+                    </div>
+                    -->
+				</section>
+
+
+			</article>
+
+			<!--//article-->
+
+
+			<article class="docs-article" id="installation">
+				<header class="docs-header">
+					<h1 class="docs-heading">Installation</h1>
+				</header>
+
+				<!-- ===============================
+                     1) FILES SETUP
+                ================================ -->
+				<section class="docs-section" id="files-setup">
+					<h2 class="section-heading">Files Setup</h2>
+					<p>
+						Before proceeding with the installation, you need to extract the script contents
+						onto the directory that will serve your domain. This can be done via cPanel’s
+						File Manager, FTP, or command line.
+					</p>
+					<h5 class="mt-4">
+						Upload and extract the archive
+					</h5>
+					<ul>
+						<li>1. If you’re using cPanel, navigate to <strong>File Manager</strong> and upload
+							your <code>.zip</code> file containing the script.</li>
+						<li>2. Once uploaded, <strong>right-click</strong> and choose <strong>Extract</strong>
+							to unpack all contents.</li>
+						<li>3. Copy the contents of the <code>Script</code> folder onto the <code>public_html</code> directory of the domain your are about to use.
+						</li>
+						<li>4. Make sure you also copy any hidden files (e.g., <code>.env</code>,
+							<code>.htaccess</code>).</li>
+					</ul>
+
+
+					<h5 class="mt-4">
+						Configure file permissions
+					</h5>
+					<p>
+						In order for the script to work properly, set the following folders to
+						<code>CHMOD 755</code>: <code>vendor</code>, <code>storage</code>, <code>bootstrap</code> .
+					</p>
+					<p>
+
+					</p>
+					<div class="alert alert-info mt-3 small">
+						<p class="mb-1">
+							<i class="fa fa-info-circle mr-2"></i>
+							For more info on setting permissions, see:
+						</p>
+						<ul class="mb-0">
+							<li class="py-1">
+								<a href="https://docs.cpanel.net/cpanel/files/file-manager/#update-file-or-folder-permissions" target="_blank">
+									cPanel - Update file or folder permissions
+								</a>
+							</li>
+							<li class="py-1">
+								<a href="https://docs.plesk.com/en-US/obsidian/customer-guide/websites-and-domains/website-content/setting-file-and-directory-access-permissions.70738" target="_blank">
+									Plesk - Setting File and Directory Access Permissions
+								</a>
+							</li>
+							<li class="py-1">
+								For CLI usage:
+								<code>chmod -R 755 directory</code>
+								or check your hosting panel for file permission options.
+							</li>
+						</ul>
+					</div>
+
+					<h5 id="docroot" class="mt-4">
+						<a href="#docroot" class="link-primary fw-light no-underline in-doc-link extra-scroll-nav" >#</a> Changing the public directory
+						<span class="badge text-light bg-danger">Important</span>
+					</h5>
+					<p>
+						Configure your web server’s document root to point to the <code>public</code>
+						directory of the software. For example, if you uploaded the code into
+						<code>example.com</code>, update the doc root to <code>example.com/public</code>.
+					</p>
+
+					<p class="alert alert-primary">
+						If your hosting provider doesn’t allow changing your DocumentRoot,
+						you can temporarily rename <code>.htaccess.sample</code> to <code>.htaccess</code>.
+						Use this only as a <strong>temporary solution</strong>.
+					</p>
+
+					<div class="alert alert-info mt-3 small">
+						<p class="mb-1">
+							<i class="fa fa-info-circle mr-2"></i>
+							For more info on changing the Document Root:
+						</p>
+						<ul class="mb-0">
+							<li class="py-1">
+								<a href="https://support.cpanel.net/hc/en-us/articles/360057802373-How-can-I-change-the-document-root-for-an-Addon-Domain-or-Subdomain" target="_blank">
+									cPanel - Update document Root for add-on domains
+								</a>
+							</li>
+							<li class="py-1">
+								<a href="https://docs.plesk.com/en-US/obsidian/administrator-guide/77500/" target="_blank">
+									Defining a Custom Document Root
+								</a>
+							</li>
+							<li class="py-1">
+								For a VPS or custom server, edit <code>DocumentRoot</code> in your site’s
+								<em>virtual host</em> configuration.
+							</li>
+						</ul>
+					</div>
+				</section>
+				<!--//section (Files Setup)-->
+
+
+				<!-- ===============================
+                     2) DATABASE SETUP
+                ================================ -->
+				<section class="docs-section" id="database-setup">
+					<h2 class="section-heading">Database Setup</h2>
+					<p>
+						You need a MySQL or MariaDB database ready for the script.
+						If using cPanel, go to <strong>MySQL Databases</strong> or the
+						<strong>MySQL Database Wizard</strong> to create a new database and user.
+					</p>
+					<ul>
+						<li><strong>Create a new database</strong> (e.g., <code>myapp_db</code>).</li>
+						<li><strong>Create a new user</strong> (e.g., <code>myapp_user</code>) with a secure password.</li>
+						<li>
+							<strong>Assign the user</strong> to the database, ensuring it has
+							<em>ALL PRIVILEGES</em> or the privileges required by your script.
+						</li>
+					</ul>
+					<p>
+						Once done, you should have the following info:
+					</p>
+					<ul>
+						<li>Database Name (e.g., <code>myapp_db</code>)</li>
+						<li>Database Username (e.g., <code>myapp_user</code>)</li>
+						<li>Database Password (e.g., <code>123456</code>)</li>
+						<li>Database Host (often <code>localhost</code>)</li>
+					</ul>
+					<div class="alert alert-info mt-3 small">
+						<p class="mb-1">
+							<i class="fa fa-info-circle mr-2"></i>
+							For more detailed instructions, see:
+						</p>
+						<ul class="mb-0">
+							<li class="py-1">
+								<a href="https://docs.cpanel.net/cpanel/databases/mysql-database-wizard/" target="_blank">
+									cPanel - MySQL® Database Wizard
+								</a>
+							</li>
+							<li class="py-1">
+								<a href="https://docs.plesk.com/en-US/obsidian/customer-guide/website-databases.69535/" target="_blank">
+									Plesk - Website databases
+								</a>
+							</li>
+							<li class="py-1">
+								<a href="https://www.digitalocean.com/community/tutorials/how-to-create-and-manage-databases-in-mysql-and-mariadb-on-a-cloud-server" target="_blank">
+									Command line - Creating and managing databases
+								</a>
+							</li>
+						</ul>
+					</div>
+				</section>
+				<!--//section (Database Setup)-->
+
+
+				<!-- ===============================
+                     3) INSTALLER
+                ================================ -->
+				<section class="docs-section" id="installer">
+					<h2 class="section-heading">Installer</h2>
+					<p>
+						After preparing your files and database, run the <strong>web-based installer</strong> by visiting
+						<code>https://your-domain.com/install</code>. This panel will guide you through a
+						simple, 3-step process:
+					</p>
+					<ol>
+						<li>
+							<strong>Requirements Check</strong>: The installer verifies if your server meets the
+							minimum requirements (PHP version, extensions, etc.). If something is missing,
+							you’ll need to fix it before proceeding.
+						</li>
+						<li>
+							<strong>Database Setup</strong>: Provide the DB name, user, password, and host you created above.
+						</li>
+						<li>
+							<strong>Site & Admin Settings</strong>: Configure your site’s name, admin login credentials,
+							and <a href="https://help.market.envato.com/hc/en-us/articles/202822600-Where-Is-My-Purchase-Code-" target="_blank">license</a> details.
+						</li>
+					</ol>
+					<p>
+						Once you finish, the installer will set up your database tables, and you’ll be
+						ready to log in to your admin panel to customize additional aspects of the platform.
+					</p>
+					<!-- Keep your installer image(s) here if desired -->
+					<img src="assets/images/installer.png" class="img-fluid" alt="installer screenshot">
+
+					<p class="alert alert-info mt-4">
+						If the web-installer is not available at <code>https://your-domain.com/install</code>, check out the <code>https://your-domain.com/public/install</code> one as well. If that one functions, it means you're <a href="#docroot">DocumentRoot</a> isn't properly set.
+					</p>
+
+
+				</section>
+				<!--//section (Installer)-->
+
+			</article>
+
+			<!--//article-->
+
+			<!-- ===============================
+                 Configuration (Parent Article)
+            ================================ -->
+			<article class="docs-article" id="configuration">
+				<header class="docs-header">
+					<h1 class="docs-heading">Configuration</h1>
+				</header>
+
+				<section class="docs-section" id="additional-requirements">
+					<h2 class="section-heading">Basic configuration</h2>
+					<p>There are many services and features you can configure and enable. However, for a working platform, these services will have to be configured first.</p>
+					<!--					<p>Once you covered the server requirements, or once you installed the script, you will also need to configure the following services.</p>-->
+
+					<div class="table-responsive mb-4">
+						<table class="table table-bordered">
+							<thead class="theme-bg-light">
+							<tr>
+								<th scope="col">Requirement</th>
+								<th scope="col">Details</th>
+							</tr>
+							</thead>
+							<tbody>
+							<tr>
+								<td><a href="#payments">Payments</a></td>
+								<td>Required for receiving payments.</td>
+							</tr>
+							<tr>
+								<td><a href="#websockets">Websockets</a></td>
+								<td>Required for the messenger and other live functionalities</td>
+							</tr>
+							<tr>
+								<td><a href="#emails">Emails</a></td>
+								<td>Required for sending platform's transactional email</td>
+							</tr>
+							<tr>
+								<td><a href="#crons">Cronjobs</a></td>
+								<td>Required for different scheduled tasks.</td>
+							</tr>
+							</tbody>
+						</table>
+					</div>
+					<!--					<p>Besides these, there are many other 3rd-party providers and features that can be enabled and configured, which you can check out down below.</p>-->
+				</section>
+
+				<!-- ===== Introduction ===== -->
+				<section class="docs-section" id="payments">
+					<h2 class="section-heading">Payments system</h2>
+					<p>
+						Below are instructions for each supported gateway. Follow the relevant steps
+						for the provider(s) you plan to use.
+					</p>
+
+					<!--					nEW-->
+					<!--					nEW-->
+					<!--					nEW-->
+					<!--					nEW-->
+
+					<div class="table-responsive mb-4">
+						<table class="table table-bordered">
+							<thead class="theme-bg-light">
+							<tr>
+								<th scope="col">Provider</th>
+								<!--								<th scope="col">Details</th>-->
+								<th scope="col">Deposits</th>
+								<th scope="col">Tips & PPV</th>
+								<th scope="col">Subscriptions</th>
+								<th scope="col">Restricted content</th>
+								<th scope="col">Region</th>
+								<th scope="col">Currencies</th>
+							</tr>
+							</thead>
+							<tbody>
+							<tr>
+								<td><a href="#paypal">Paypal</a></td>
+								<td><span class="text-success"><i class="fa fa-check"></i></span> </td>
+								<td><span class="text-success"><i class="fa fa-check"></i></span> </td>
+								<td><span class="text-success"><i class="fa fa-check"></i></span> </td>
+								<td><span class="text-danger"><i class="fa fa-times"></i></span> </td>
+								<td><span class="">Global</span> </td>
+								<td><a href="https://developer.paypal.com/docs/reports/reference/paypal-supported-currencies/" target="_blank" rel="nofollow">Multiple</a> </td>
+							</tr>
+							<tr>
+								<td><a href="#stripe">Stripe</a></td>
+								<td><span class="text-success"><i class="fa fa-check"></i></span> </td>
+								<td><span class="text-success"><i class="fa fa-check"></i></span> </td>
+								<td><span class="text-success"><i class="fa fa-check"></i></span> </td>
+								<td><span class="text-danger"><i class="fa fa-times"></i></span> </td>
+								<td><span class="">Global</span> </td>
+								<td><a href="https://docs.stripe.com/currencies" target="_blank" rel="nofollow">Multiple</a> </td>
+							</tr>
+							<tr>
+								<td><a href="#ccbill">CCBill</a></td>
+								<td><span class="text-success"><i class="fa fa-check"></i></span> </td>
+								<td><span class="text-success"><i class="fa fa-check"></i></span> </td>
+								<td><span class="text-success"><i class="fa fa-check"></i></span> </td>
+								<td><span class="text-success"><i class="fa fa-check"></i></span> </td>
+								<td><span class="">Global</span> </td>
+								<td><a href="https://ccbill.com/doc/accepted-payment-methods" target="_blank" rel="nofollow">Multiple</a> </td>
+								<!--								<td>Required for the messenger and other live functionalities</td>-->
+							</tr>
+							<tr>
+								<td><a href="#verotel">Verotel</a></td>
+								<td><span class="text-success"><i class="fa fa-check"></i></span> </td>
+								<td><span class="text-success"><i class="fa fa-check"></i></span> </td>
+								<td><span class="text-success"><i class="fa fa-check"></i></span> </td>
+								<td><span class="text-success"><i class="fa fa-check"></i></span> </td>
+								<td><span class="">Global</span> </td>
+								<td><a href="https://www.verotel.com/en/paymentprocessing.html" target="_blank" rel="nofollow">Multiple</a> </td>
+							</tr>
+							<tr>
+								<td><a href="#nowpayments">NowPayments</a></td>
+								<td><span class="text-success"><i class="fa fa-check"></i></span> </td>
+								<td><span class="text-success"><i class="fa fa-check"></i></span> </td>
+								<td>
+									<span class="text-warning">
+									<span data-bs-toggle="tooltip" data-bs-placement="top" title="Users can deposit currency into their local wallet, then use that balance to do recurring subscriptions.">
+										<i class="fa fa-warning"></i>
+									</span>
+									</span>
+								</td>
+								<td><span class="text-success"><i class="fa fa-check"></i></span> </td>
+								<td><span class="">Global</span> </td>
+
+								<td><a href="https://ccbill.com/doc/accepted-payment-methods" target="_blank" rel="nofollow">Multiple</a> </td>
+								<!--								<td>Required for the messenger and other live functionalities</td>-->
+							</tr>
+							<tr>
+								<td><a href="#coinbase">Coinbase</a></td>
+								<td><span class="text-success"><i class="fa fa-check"></i></span> </td>
+								<td><span class="text-success"><i class="fa fa-check"></i></span> </td>
+								<td>
+									<span class="text-warning">
+									<span data-bs-toggle="tooltip" data-bs-placement="top" title="Users can deposit currency into their local wallet, then use that balance to do recurring subscriptions.">
+										<i class="fa fa-warning"></i>
+									</span>
+									</span>
+								</td>
+								<td><span class="text-danger"><i class="fa fa-times"></i></span> </td>
+
+								<td><span class="">Global</span> </td>
+
+								<td><a href="https://ccbill.com/doc/accepted-payment-methods" target="_blank" rel="nofollow">Multiple</a> </td>
+								<!--								<td>Required for the messenger and other live functionalities</td>-->
+							</tr>
+							<tr>
+								<td><a href="#paystack">Paystack</a></td>
+								<td><span class="text-success"><i class="fa fa-check"></i></span> </td>
+								<td><span class="text-success"><i class="fa fa-check"></i></span> </td>
+								<td>
+									<span class="text-warning">
+									<span data-bs-toggle="tooltip" data-bs-placement="top" title="Users can deposit currency into their local wallet, then use that balance to do recurring subscriptions.">
+										<i class="fa fa-warning"></i>
+									</span>
+									</span>
+								</td>
+								<td>
+									<span class="text-warning">
+									<span data-bs-toggle="tooltip" data-bs-placement="top" title="Provider's terms and conditions are not clear or do not explicitly ban the use for high-risk payments.">
+										<i class="fa fa-warning"></i>
+									</span>
+									</span>
+								</td>
+								<td><span class="">Africa</span> </td>
+								<!--								<td><a href="https://paystack.com/docs/api/#supported-currency" target="_blank" rel="nofollow">Multiple</a> </td>-->
+								<td>USD, NGN, GHS, ZAR, KES</td>
+							</tr>
+							<tr>
+								<td><a href="#yookassa">YooMoney</a></td>
+								<td><span class="text-success"><i class="fa fa-check"></i></span> </td>
+								<td><span class="text-success"><i class="fa fa-check"></i></span> </td>
+								<td>
+									<span class="text-warning">
+									<span data-bs-toggle="tooltip" data-bs-placement="top" title="Users can pay with YooMoney for one-time transactions. Recurring subscriptions can still be funded through wallet deposits.">
+										<i class="fa fa-warning"></i>
+									</span>
+									</span>
+								</td>
+								<td>
+									<span class="text-warning">
+									<span data-bs-toggle="tooltip" data-bs-placement="top" title="Provider's terms and conditions are not clear or do not explicitly ban the use for high-risk payments.">
+										<i class="fa fa-warning"></i>
+									</span>
+									</span>
+								</td>
+								<td><span class="">Russia</span> </td>
+								<td>RUB</td>
+							</tr>
+							<tr>
+								<td><a href="#mollie">Mollie</a></td>
+								<td><span class="text-success"><i class="fa fa-check"></i></span> </td>
+								<td><span class="text-success"><i class="fa fa-check"></i></span> </td>
+								<td>
+									<span class="text-warning">
+									<span data-bs-toggle="tooltip" data-bs-placement="top" title="Users can pay with Mollie for one-time transactions. Recurring subscriptions can still be funded through wallet deposits.">
+										<i class="fa fa-warning"></i>
+									</span>
+									</span>
+								</td>
+								<td>
+									<span class="text-warning">
+									<span data-bs-toggle="tooltip" data-bs-placement="top" title="Provider's terms and conditions are not clear or do not explicitly ban the use for high-risk payments.">
+										<i class="fa fa-warning"></i>
+									</span>
+									</span>
+								</td>
+								<td><span class="">Europe</span> </td>
+								<td><a href="https://docs.mollie.com/docs/multicurrency" target="_blank" rel="nofollow">Multiple</a> </td>
+							</tr>
+							<tr>
+								<td><a href="#flutterwave">Flutterwave</a></td>
+								<td><span class="text-success"><i class="fa fa-check"></i></span> </td>
+								<td><span class="text-success"><i class="fa fa-check"></i></span> </td>
+								<td>
+									<span class="text-warning">
+									<span data-bs-toggle="tooltip" data-bs-placement="top" title="Users can pay with Flutterwave for one-time transactions. Recurring subscriptions can still be funded through wallet deposits.">
+										<i class="fa fa-warning"></i>
+									</span>
+									</span>
+								</td>
+								<td>
+									<span class="text-warning">
+									<span data-bs-toggle="tooltip" data-bs-placement="top" title="Provider's terms and conditions are not clear or do not explicitly ban the use for high-risk payments.">
+										<i class="fa fa-warning"></i>
+									</span>
+									</span>
+								</td>
+								<td><span class="">Africa</span> </td>
+								<td><a href="https://developer.flutterwave.com/docs/currencies" target="_blank" rel="nofollow">Multiple</a> </td>
+							</tr>
+							<tr>
+								<td><a href="#coingate">CoinGate</a></td>
+								<td><span class="text-success"><i class="fa fa-check"></i></span> </td>
+								<td><span class="text-success"><i class="fa fa-check"></i></span> </td>
+								<td>
+									<span class="text-warning">
+									<span data-bs-toggle="tooltip" data-bs-placement="top" title="Users can pay with CoinGate for one-time transactions. Recurring subscriptions can still be funded through wallet deposits.">
+										<i class="fa fa-warning"></i>
+									</span>
+									</span>
+								</td>
+								<td>
+									<span class="text-warning">
+									<span data-bs-toggle="tooltip" data-bs-placement="top" title="Provider's terms and conditions are not clear or do not explicitly ban the use for high-risk payments.">
+										<i class="fa fa-warning"></i>
+									</span>
+									</span>
+								</td>
+								<td><span class="">Global</span> </td>
+								<td><a href="https://coingate.com/supported-currencies" target="_blank" rel="nofollow">Multiple</a> </td>
+							</tr>
+							<tr>
+								<td><a href="#xendit">Xendit</a></td>
+								<td><span class="text-success"><i class="fa fa-check"></i></span> </td>
+								<td><span class="text-success"><i class="fa fa-check"></i></span> </td>
+								<td>
+									<span class="text-warning">
+									<span data-bs-toggle="tooltip" data-bs-placement="top" title="Users can pay with Xendit for one-time transactions. Recurring subscriptions can still be funded through wallet deposits.">
+										<i class="fa fa-warning"></i>
+									</span>
+									</span>
+								</td>
+								<td>
+									<span class="text-warning">
+									<span data-bs-toggle="tooltip" data-bs-placement="top" title="Provider's terms and conditions are not clear or do not explicitly ban the use for high-risk payments.">
+										<i class="fa fa-warning"></i>
+									</span>
+									</span>
+								</td>
+								<td><span class="">Southeast Asia</span> </td>
+								<td>IDR, PHP, MYR, THB, VND, USD, HKD</td>
+							</tr>
+							<tr>
+								<td><a href="#paddle">Paddle</a></td>
+								<td><span class="text-success"><i class="fa fa-check"></i></span> </td>
+								<td><span class="text-success"><i class="fa fa-check"></i></span> </td>
+								<td>
+									<span class="text-warning">
+									<span data-bs-toggle="tooltip" data-bs-placement="top" title="Users can pay with Paddle for one-time transactions. Recurring subscriptions can still be funded through wallet deposits.">
+										<i class="fa fa-warning"></i>
+									</span>
+									</span>
+								</td>
+								<td>
+									<span class="text-warning">
+									<span data-bs-toggle="tooltip" data-bs-placement="top" title="Provider's terms and conditions are not clear or do not explicitly ban the use for high-risk payments.">
+										<i class="fa fa-warning"></i>
+									</span>
+									</span>
+								</td>
+								<td><span class="">Global</span> </td>
+								<td><a href="https://developer.paddle.com/concepts/sell/supported-currencies" target="_blank" rel="nofollow">Multiple</a> </td>
+							</tr>
+							<tr>
+								<td><a href="#cryptocom">Crypto.com</a></td>
+								<td><span class="text-success"><i class="fa fa-check"></i></span> </td>
+								<td><span class="text-success"><i class="fa fa-check"></i></span> </td>
+								<td>
+									<span class="text-warning">
+									<span data-bs-toggle="tooltip" data-bs-placement="top" title="Users can pay with Crypto.com for one-time transactions. Recurring subscriptions can still be funded through wallet deposits.">
+										<i class="fa fa-warning"></i>
+									</span>
+									</span>
+								</td>
+								<td>
+									<span class="text-warning">
+									<span data-bs-toggle="tooltip" data-bs-placement="top" title="Provider's terms and conditions are not clear or do not explicitly ban the use for high-risk payments.">
+										<i class="fa fa-warning"></i>
+									</span>
+									</span>
+								</td>
+								<td><span class="">Global</span> </td>
+								<td><a href="https://pay-docs.crypto.com/" target="_blank" rel="nofollow">Multiple</a> </td>
+							</tr>
+							<tr>
+								<td><a href="#mercadopago">MercadoPago</a></td>
+								<td><span class="text-success"><i class="fa fa-check"></i></span> </td>
+								<td><span class="text-success"><i class="fa fa-check"></i></span> </td>
+								<td>
+									<span class="text-warning">
+									<span data-bs-toggle="tooltip" data-bs-placement="top" title="Users can deposit currency into their local wallet, then use that balance to do recurring subscriptions.">
+										<i class="fa fa-warning"></i>
+									</span>
+									</span>
+								</td>
+								<td><span class="text-danger"><i class="fa fa-times"></i></span> </td>
+								<td><span class="">South America</span> </td>
+								<td>ARS, BRL, MXN, CLP, COP, PEN, UYU </td>
+								<!--								<td>Required for the messenger and other live functionalities</td>-->
+							</tr>
+							<tr>
+								<td><a href="#vizzionpay">VizzionPay (Pix)</a></td>
+								<td><span class="text-success"><i class="fa fa-check"></i></span></td>
+								<td><span class="text-success"><i class="fa fa-check"></i></span></td>
+								<td>
+									<span class="text-warning">
+										<span data-bs-toggle="tooltip" data-bs-placement="top" tabindex="0" title="Users can deposit currency into their local wallet, then use that balance to do recurring subscriptions. Direct recurring Pix payments are not supported by this integration.">
+											<i class="fa fa-warning"></i>
+										</span>
+									</span>
+								</td>
+								<td>
+									<span class="text-warning">
+										<span data-bs-toggle="tooltip" data-bs-placement="top" tabindex="0" title="Confirm account eligibility and content restrictions with VizzionPay before enabling this provider.">
+											<i class="fa fa-warning"></i>
+										</span>
+									</span>
+								</td>
+								<td>Brazil (Pix)</td>
+								<td>BRL</td>
+							</tr>
+							<tr>
+								<td><a href="#razorpay">Razorpay</a></td>
+								<td><span class="text-success"><i class="fa fa-check"></i></span> </td>
+								<td><span class="text-success"><i class="fa fa-check"></i></span> </td>
+								<td>
+									<span class="text-warning">
+									<span data-bs-toggle="tooltip" data-bs-placement="top" title="Users can deposit currency into their local wallet, then use that balance to do recurring subscriptions.">
+										<i class="fa fa-warning"></i>
+									</span>
+									</span>
+								</td>
+								<td><span class="text-danger"><i class="fa fa-times"></i></span> </td>
+								<td><span class="">India</span> </td>
+								<td><a href="https://razorpay.com/docs/payments/international-payments/#supported-currencies" target="_blank" rel="nofollow">Multiple</a> </td>
+							</tr>
+							<tr>
+								<td><a href="#offline-payments">Offline payments</a></td>
+								<td><span class="text-success"><i class="fa fa-check"></i></span> </td>
+								<td><span class="text-success"><i class="fa fa-check"></i></span> </td>
+								<td>
+									<span class="text-warning">
+									<span data-bs-toggle="tooltip" data-bs-placement="top" title="Users can deposit currency into their local wallet, then use that balance to do recurring subscriptions.">
+										<i class="fa fa-warning"></i>
+									</span>
+									</span>
+								</td>
+								<td><span class="text-success"><i class="fa fa-check"></i></span> </td>
+								<td><span class="">Global</span> </td>
+								<td>Multiple </td>
+								<!--								<td>Required for the messenger and other live functionalities</td>-->
+							</tr>
+							</tbody>
+						</table>
+					</div>
+
+
+
+					<p>
+						To receive payments, you need to set up at least one payment provider.
+					</p>
+					<p>
+						Go to
+						<code>Admin &gt; Settings &gt; Payments</code> to configure your general payments settings and configure the chosen provider(s).
+					</p>
+
+				</section><!--//section-->
+
+				<!-- ===== Stripe ===== -->
+				<section class="docs-section" id="stripe">
+					<h2 class="section-heading"><a href="#stripe" class="link-primary fw-light no-underline in-doc-link">#</a> Stripe</h2>
+					<ul>
+						<li>
+							Log in to your
+							<a href="https://dashboard.stripe.com/login" target="_blank">Stripe Dashboard</a>.
+						</li>
+						<li>
+							From the sidebar, go to
+							<a href="https://dashboard.stripe.com/developers" target="_blank">Developers</a>
+							&gt;
+							<a href="https://dashboard.stripe.com/apikeys" target="_blank">API Keys</a>.
+						</li>
+						<li>
+							Copy the <code>Publishable key</code> and <code>Secret key</code> and paste them into
+							<code>Admin &gt; Settings &gt; Payments &gt; Processors &gt; Stripe</code>.
+						</li>
+						<li>
+							Next, open
+							<a href="https://dashboard.stripe.com/webhooks" target="_blank">Webhooks</a>
+							and click <code>Add endpoint</code>.
+						</li>
+						<li>
+							For the <code>Endpoint URL</code>, use the webhook endpoint from
+							<code>Admin &gt; Settings &gt; Payments &gt; Processors &gt; Stripe</code>.
+						</li>
+						<li>
+							Stripe now shows two webhook payload formats.
+							You should create both endpoints if Stripe requires them, but this integration uses the <code>Snapshot</code> webhook endpoint because it expects the snapshot payload format.
+						</li>
+						<li>
+							The <code>Thin</code> endpoint can be ignored for this integration, or disabled after creation if Stripe requires you to create it first.
+						</li>
+						<li>
+							On the <code>Snapshot</code> endpoint, select the <code>Version</code> (latest) and choose
+							<code>Select all events</code> under <code>events to listen to</code>.
+						</li>
+						<li>
+							After creating the <code>Snapshot</code> endpoint, Stripe provides a <strong>Webhook secret</strong>.
+							Copy that into <code>Admin &gt; Settings &gt; Payments &gt;
+							Stripe Webhooks Secret</code>.
+						</li>
+						<li>
+							<strong>Enable OXXO with Stripe</strong>
+							<ul>
+								<li>Complete the general setup steps outlined above.</li>
+								<li>
+									Log in to your Stripe account and navigate to <code>Payment methods</code>. Enable OXXO as a payment method.
+								</li>
+								<li>
+									In the admin panel, go to <code>Settings &gt; Payments &gt; Processors &gt; Stripe</code> and enable OXXO.
+								</li>
+								<li>
+									Update the existing <a href="https://dashboard.stripe.com/webhooks" target="_blank">webhook</a> to listen for the following events:
+									<ul>
+										<li><code>checkout.session.async_payment_succeeded</code></li>
+										<li><code>checkout.session.async_payment_failed</code></li>
+									</ul>
+								</li>
+							</ul>
+						</li>
+						<li>
+							<strong>Enable iDEAL, Blik, Bancontact, EPS, Giropay, and Przelewy24 with Stripe</strong>
+							<ul>
+								<li>Complete the general setup steps outlined above. Enabling OXXO is optional.</li>
+								<li>
+									Log in to your Stripe account and navigate to <code>Payment methods</code>. Enable the desired payment methods.
+								</li>
+								<li>
+									In the admin panel, go to <code>Settings &gt; Payments &gt; Processors &gt; Stripe</code> and enable the desired payment methods so they appear on the Stripe checkout page.
+								</li>
+							</ul>
+						</li>
+					</ul>
+				</section><!--//section-->
+
+
+				<!-- ===== PayPal ===== -->
+				<section class="docs-section" id="paypal">
+					<h2 class="section-heading"><a href="#paypal" class="link-primary fw-light no-underline in-doc-link">#</a> PayPal</h2>
+					<ul>
+						<li>
+							Log in via the
+							<a href="https://developer.paypal.com/developer/applications/" target="_blank">
+								PayPal Developer Dashboard
+							</a>.
+						</li>
+						<li>
+							Go to <a href="https://developer.paypal.com/developer/applications/" target="_blank">
+							My apps &amp; credentials
+						</a>, set <code>Live</code>, and click <code>Create App</code> to make a new PayPal app.
+						</li>
+						<li>
+							Copy the <code>ClientID</code> &amp; <code>Secret Key</code> and add them into
+							<strong>Settings &gt; Payments</strong> in your admin panel.
+						</li>
+						<li>
+							Back in the PayPal dashboard, select your newly created app (under <code>Live</code>).
+						</li>
+						<li>
+							Scroll down to <code>Production Webhooks</code> and click <code>Add Webhook</code>.
+						</li>
+						<li>
+							For <strong>Webhook URL</strong>, use the endpoint from
+							<code>Admin &gt; Settings &gt; Payments</code>.
+						</li>
+						<li>
+							After creating your webhook in the PayPal Developer Dashboard, copy the
+							<strong>Webhook ID</strong> and add it to
+							<code>Admin &gt; Settings &gt; Payments &gt; Processors &gt; PayPal &gt; PayPal Webhook ID</code>.
+							While this step is optional, adding the <strong>Webhook ID</strong> allows our system to
+							securely verify and validate incoming PayPal webhook signatures.
+						</li>
+						<li>
+							Under <strong>Event types</strong>, select <code>All Events</code> and click
+							<code>Save</code>.
+						</li>
+					</ul>
+				</section><!--//section-->
+
+				<!-- ===== Coinbase ===== -->
+				<section class="docs-section" id="coinbase">
+					<h2 class="section-heading"><a href="#coinbase" class="link-primary fw-light no-underline in-doc-link">#</a> Coinbase</h2>
+					<ul>
+						<li>
+							Log in to
+							<a href="https://commerce.coinbase.com/signin" target="_blank">Coinbase Commerce</a>.
+						</li>
+						<li>
+							Go to the
+							<a href="https://commerce.coinbase.com/dashboard/settings" target="_blank">
+								Settings</a> section.
+						</li>
+						<li>
+							Under <strong>API keys</strong>, click <b>Create an API key</b> and copy it.
+							Paste it into <strong>Settings &gt; Payments</strong> in your admin panel.
+						</li>
+						<li>
+							For <strong>Webhook subscriptions</strong>, click <b>Add an endpoint</b>.
+							The webhook URL is in <code>Admin &gt; Settings &gt; Payments</code>.
+						</li>
+						<li>
+							Click <b>Show shared secret</b> and add it into the admin panel as well.
+						</li>
+					</ul>
+				</section><!--//section-->
+
+				<!-- ===== NowPayments ===== -->
+				<section class="docs-section" id="nowpayments">
+					<h2 class="section-heading"><a href="#nowpayments" class="link-primary fw-light no-underline in-doc-link">#</a> NowPayments</h2>
+					<ul>
+						<li>
+							Log in at
+							<a href="https://account.nowpayments.io/sign-in" target="_blank">NowPayments</a>.
+						</li>
+						<li>
+							Go to
+							<a href="https://account.nowpayments.io/store-settings" target="_blank">
+								Store settings
+							</a> and add a new <b>API Key</b>.
+						</li>
+						<li>
+							Copy the key and paste it into <strong>Settings &gt; Payments</strong>
+							as <code>NowPayments Api Key</code>.
+						</li>
+						<li>
+							Generate an <code>IPN secret key</code> there and add it into
+							<code>Admin &gt; Settings &gt; Payments &gt; NowPayments IPN Secret Key</code>.
+						</li>
+						<li>
+							Add crypto wallets in your NowPayments account. We recommend adding many to
+							lower conversion rates.
+						</li>
+						<li>
+							<strong>We recommend</strong> setting a <b>payment covering percentage</b>
+							so that slightly underpaid transactions can still count as completed.
+							Example: If set to 5%, a $100 invoice will be treated as paid in full
+							if $95 is received.
+						</li>
+					</ul>
+					<div class="alert alert-info mt-3 small">
+						<p><i class="fa fa-info-circle"></i>
+							If a payment is <strong>partially paid</strong> below your threshold,
+							you will receive an email to manually process or refund.</p>
+					</div>
+				</section><!--//section-->
+
+				<!-- ===== CCBill ===== -->
+				<section class="docs-section" id="ccbill">
+					<h2 class="section-heading"><a href="#ccbill" class="link-primary fw-light no-underline in-doc-link">#</a> CCBill</h2>
+					<ul>
+						<li>
+							Log in via
+							<a href="https://admin.ccbill.com/loginMM.cgi" target="_blank">CCBill sign in</a>.
+						</li>
+						<li>
+							Go to <strong>FlexForms Systems</strong> and note your <b>Flex ID</b>.
+						</li>
+						<li>
+							Add the <code>FlexForm Id</code> in
+							<code>Settings &gt; Payments &gt; Processors &gt; CCBill</code>.
+						</li>
+						<li>
+							Add your <code>CCBill Account Number</code> in admin settings.
+						</li>
+						<li>
+							Go to <code>Account Info &gt; Sub Account Admin</code>, under <code>Basic</code>
+							to set your approval &amp; denial URLs (from <code>Admin &gt; Settings &gt; Payments</code>).
+						</li>
+						<li>
+							In <code>Webhooks</code>, add your admin <strong>CCBill Webhook URL</strong>
+							(format: <b>JSON</b>).
+						</li>
+						<li>
+							For recurring payments, repeat steps for your <em>recurring sub account</em>.
+						</li>
+						<li>
+							Request your <code>Salt key</code> from CCBill and fill it in the admin panel.
+						</li>
+						<li>
+							To automatically cancel subscriptions, set up a <strong>DataLink API user</strong>:
+							<ul>
+								<li>In your CCBill recurring sub account, go to
+									<code>Account info &gt; DataLink Services Suite</code>.</li>
+								<li>Click <code>Add user</code>, fill in a username and password,
+									enable <code>Subsystem</code> checkboxes, and add your server IP to <code>Valid Ips</code>.
+								</li>
+								<li>Click <b>Store user</b> and add these credentials in
+									<code>Settings &gt; Payments &gt; Processors &gt; CCBill</code>
+									as <code>CCBill DataLink Username / Password</code>.
+								</li>
+							</ul>
+						</li>
+					</ul>
+				</section><!--//section-->
+
+				<!-- ===== Verotel ===== -->
+				<section class="docs-section" id="verotel">
+					<h2 class="section-heading">
+						<a href="#verotel" class="link-primary fw-light no-underline in-doc-link">#</a> Verotel
+					</h2>
+					<ul>
+						<li>
+							Log in via
+							<a href="https://controlcenter.verotel.com/login" target="_blank">Verotel Control Center</a>.
+						</li>
+						<li>
+							Complete all required steps to start processing payments and receiving payouts.
+						</li>
+						<li>
+							Navigate to <code>Setup Websites</code> and click <code>Add a new website</code>.
+						</li>
+						<li>
+							Select <code>FlexPay</code> as the integration type, click <b>Add new website</b>, and enter your website details.
+						</li>
+						<li>
+							After creating the website, go to <code>FlexPay options</code>.
+						</li>
+						<li>
+							In <code>FlexPay postback URL</code>, add your admin <b>Verotel Webhook URL</b> (found in your admin panel).
+						</li>
+						<li>
+							Copy the <code>shopID</code> and <code>signatureKey</code> and paste them into
+							<code>Settings &gt; Payments &gt; Processors &gt; Verotel</code>.
+						</li>
+						<li>
+							To enable automatic subscription cancellations, set up a <b>ControlCenter API user</b>:
+							<ul>
+								<li>Request Verotel to enable ControlCenter API for your account.</li>
+								<li>Go to <a href="https://controlcenter.verotel.com/setupControlCenterAPI" target="_blank">ControlCenter API setup</a>.</li>
+								<li>Select <code>Access type</code> as <code>Read and write</code>, then click <code>Add API user</code>.</li>
+								<li>
+									Copy the <code>username</code> and <code>password</code>, and add them under
+									<code>Settings &gt; Payments &gt; Processors &gt; Verotel</code> as
+									<code>Verotel ControlCenter API Username / Password</code>.
+								</li>
+							</ul>
+						</li>
+					</ul>
+				</section>
+
+				<!-- ===== Paystack ===== -->
+				<section class="docs-section" id="paystack">
+					<h2 class="section-heading"><a href="#paystack" class="link-primary fw-light no-underline in-doc-link">#</a> Paystack</h2>
+					<ul>
+						<li>
+							Log in at
+							<a href="https://dashboard.paystack.com/#/login" target="_blank">
+								Paystack dashboard
+							</a>.
+						</li>
+						<li>
+							Go to <a href="https://dashboard.paystack.com/#/settings/developer" target="_blank">
+							Settings &gt; Developer
+						</a>.
+						</li>
+						<li>
+							Under <b>API Keys &amp; Webhooks</b>, copy the <code>Secret key</code>
+							and paste it into
+							<strong>Settings &gt; Payments &gt; Processors &gt; Paystack</strong>.
+						</li>
+						<li>
+							Copy your <code>Webhook &amp; Callback</code> URLs from the admin panel
+							and add them to Paystack’s <code>Settings &gt; Developer</code> as well.
+						</li>
+					</ul>
+				</section><!--//section-->
+
+				<!-- ===== YooMoney ===== -->
+				<section class="docs-section" id="yookassa">
+					<h2 class="section-heading"><a href="#yookassa" class="link-primary fw-light no-underline in-doc-link">#</a> YooMoney</h2>
+					<ul>
+						<li>
+							Log in to your
+							<a href="https://yookassa.ru" target="_blank">
+								YooMoney merchant account
+							</a>
+							and open your shop settings or API section.
+						</li>
+						<li>
+							Copy your <code>Shop ID</code> and <code>Secret key</code>.
+						</li>
+						<li>
+							Add them into the admin panel under
+							<code>Settings &gt; Payments &gt; Processors &gt; YooMoney</code>.
+						</li>
+						<li>
+							In your YooMoney dashboard, configure the webhook / notification URL using the endpoint shown in the admin panel.
+							This is required so payment statuses are synced back into the platform.
+						</li>
+					</ul>
+				</section><!--//section-->
+
+				<!-- ===== Mollie ===== -->
+				<section class="docs-section" id="mollie">
+					<h2 class="section-heading"><a href="#mollie" class="link-primary fw-light no-underline in-doc-link">#</a> Mollie</h2>
+					<ul>
+						<li>
+							Log in to your
+							<a href="https://my.mollie.com/dashboard/" target="_blank">Mollie dashboard</a>
+							and open your API key settings.
+						</li>
+						<li>
+							Copy your <code>API key</code>.
+						</li>
+						<li>
+							Add it into the admin panel under
+							<code>Settings &gt; Payments &gt; Processors &gt; Mollie &gt; API key</code>.
+						</li>
+						<li>
+							No manual webhook setup is required for this integration.
+							The notification URL is sent automatically with each payment request, together with the return and cancel URLs.
+						</li>
+					</ul>
+				</section><!--//section-->
+
+				<!-- ===== Flutterwave ===== -->
+				<section class="docs-section" id="flutterwave">
+					<h2 class="section-heading"><a href="#flutterwave" class="link-primary fw-light no-underline in-doc-link">#</a> Flutterwave</h2>
+					<ul>
+						<li>
+							Log in to your
+							<a href="https://dashboard.flutterwave.com/" target="_blank">Flutterwave dashboard</a>
+							and open your API or developer settings.
+						</li>
+						<li>
+							Copy your <code>Secret key</code>.
+						</li>
+						<li>
+							Add it into the admin panel under
+							<code>Settings &gt; Payments &gt; Processors &gt; Flutterwave &gt; Secret key</code>.
+						</li>
+						<li>
+							In your Flutterwave dashboard webhook settings, configure the webhook URL from the admin panel and use the same value for
+							<code>Webhook secret hash</code>
+							in both Flutterwave and
+							<code>Settings &gt; Payments &gt; Processors &gt; Flutterwave &gt; Webhook secret hash</code>.
+						</li>
+						<li>
+							Under <code>Webhook preferences</code>, enable all of these:
+							<code>Receive webhook response in JSON format</code>,
+							<code>Enable webhook retries</code>,
+							<code>Enable v3 webhooks</code>, and
+							<code>Enable resend webhook from the dashboard</code>.
+						</li>
+					</ul>
+				</section><!--//section-->
+
+				<!-- ===== CoinGate ===== -->
+				<section class="docs-section" id="coingate">
+					<h2 class="section-heading"><a href="#coingate" class="link-primary fw-light no-underline in-doc-link">#</a> CoinGate</h2>
+					<ul>
+						<li>
+							Log in to your
+							<a href="https://app.coingate.com/" target="_blank">CoinGate dashboard</a>
+							and open your API settings.
+						</li>
+						<li>
+							Copy your <code>API token</code>.
+						</li>
+						<li>
+							Add it into the admin panel under
+							<code>Settings &gt; Payments &gt; Processors &gt; CoinGate &gt; API token</code>.
+						</li>
+						<li>
+							Set
+							<code>Settings &gt; Payments &gt; Processors &gt; CoinGate &gt; Mode</code>
+							to match the token you are using.
+							Use <code>Live</code> with live tokens and <code>Sandbox</code> with sandbox tokens.
+						</li>
+						<li>
+							You can switch between live and sandbox API keys whenever you want to test, but sandbox tokens work only with sandbox mode.
+						</li>
+						<li>
+							In your CoinGate callback settings, make sure the callback format is set to <code>JSON</code>.
+						</li>
+					</ul>
+				</section><!--//section-->
+
+				<!-- ===== Xendit ===== -->
+				<section class="docs-section" id="xendit">
+					<h2 class="section-heading"><a href="#xendit" class="link-primary fw-light no-underline in-doc-link">#</a> Xendit</h2>
+					<ul>
+						<li>
+							Log in to your
+							<a href="https://dashboard.xendit.co/home" target="_blank">Xendit dashboard</a>
+							and open your API or developer settings.
+						</li>
+						<li>
+							Copy your <code>Secret key</code>.
+						</li>
+						<li>
+							When generating the secret key, grant <code>Write</code> permission for Xendit's money-in / payment features.
+							Avoid granting broader permissions than necessary for this integration.
+						</li>
+						<li>
+							Add it into the admin panel under
+							<code>Settings &gt; Payments &gt; Processors &gt; Xendit</code>.
+						</li>
+						<li>
+							In your Xendit dashboard, configure the webhook / callback URL and generate or copy the matching callback token.
+						</li>
+						<li>
+							Copy the webhook token into
+							<code>Settings &gt; Payments &gt; Processors &gt; Xendit &gt; Webhook token</code>.
+						</li>
+					</ul>
+				</section><!--//section-->
+
+				<!-- ===== Paddle ===== -->
+				<section class="docs-section" id="paddle">
+					<h2 class="section-heading"><a href="#paddle" class="link-primary fw-light no-underline in-doc-link">#</a> Paddle</h2>
+					<ul>
+						<li>
+							Log in to your
+							<a href="https://vendors.paddle.com/" target="_blank">Paddle dashboard</a>
+							and open the developer settings for API keys and notifications.
+						</li>
+						<li>
+							Create a new private <code>API key</code>.
+						</li>
+						<li>
+							When generating the key, grant these permissions:
+							<code>Transactions (Read)</code> and <code>Transactions (Write)</code>.
+						</li>
+						<li>
+							Copy the API key into
+							<code>Settings &gt; Payments &gt; Processors &gt; Paddle &gt; API key</code>.
+						</li>
+						<li>
+							Create a Paddle notification destination using the webhook URL from the admin panel.
+						</li>
+						<li>
+							Subscribe that destination to <code>transaction.completed</code>, then copy the generated endpoint secret key into
+							<code>Settings &gt; Payments &gt; Processors &gt; Paddle &gt; Webhook secret</code>.
+						</li>
+						<li>
+							Go to <code>Checkout &gt; Hosted Checkouts</code> in Paddle and create or open the hosted checkout used for this integration.
+						</li>
+						<li>
+							Set the hosted checkout return URL to the URL shown in the admin panel.
+							The webhook above should stay enabled because it is used for the final payment confirmation.
+						</li>
+						<li>
+							Copy the full hosted checkout link, for example
+							<code>https://pay.paddle.io/checkout/hsc_...</code>,
+							and paste it into
+							<code>Settings &gt; Payments &gt; Processors &gt; Paddle &gt; Hosted checkout URL</code>.
+						</li>
+					</ul>
+				</section><!--//section-->
+
+				<!-- ===== Crypto.com ===== -->
+				<section class="docs-section" id="cryptocom">
+					<h2 class="section-heading"><a href="#cryptocom" class="link-primary fw-light no-underline in-doc-link">#</a> Crypto.com</h2>
+					<ul>
+						<li>
+							Log in to your
+							<a href="https://merchant.crypto.com/users/sign_in" target="_blank">Crypto.com Pay merchant dashboard</a>
+							and open your developer or API settings.
+						</li>
+						<li>
+							Copy your <code>Secret key</code>.
+						</li>
+						<li>
+							Add it into the admin panel under
+							<code>Settings &gt; Payments &gt; Processors &gt; Crypto.com</code>.
+						</li>
+						<li>
+							In your Crypto.com Pay webhook settings, configure the webhook URL from the admin panel.
+						</li>
+						<li>
+							Subscribe to <code>payment.captured</code> and <code>payment.cancelled</code>, then copy the matching signature secret into
+							<code>Settings &gt; Payments &gt; Processors &gt; Crypto.com &gt; Webhook secret</code>.
+						</li>
+					</ul>
+				</section><!--//section-->
+
+				<!-- ===== MercadoPago ===== -->
+				<section class="docs-section" id="mercadopago">
+					<h2 class="section-heading"><a href="#mercadopago" class="link-primary fw-light no-underline in-doc-link">#</a> MercadoPago</h2>
+					<ul>
+						<li>
+							Log in to your MercadoPago developer account at
+							<a href="https://www.mercadopago.com.br/developers" target="_blank">MercadoPago Developer Portal</a>.
+						</li>
+						<li>
+							Navigate to <a href="https://www.mercadopago.com.br/developers/panel/app" target="_blank">Your Applications</a>.
+						</li>
+						<li>
+							Click <b>Create Application</b>.
+						</li>
+						<li>
+							Choose a name for your application.
+						</li>
+						<li>
+							Under <code>What type of payment solution will you integrate?</code>, select <code>Online payments</code>.
+						</li>
+						<li>
+							For <code>Are you using an e-commerce platform?</code>, select <code>No</code>.
+						</li>
+						<li>
+							Under <code>Which product are you integrating?</code>, select <code>CheckoutPro</code>.
+						</li>
+						<li>
+							The <code>Integration model</code> field is optional, so you can leave it empty.
+						</li>
+						<li>
+							After successfully creating the application, go to the <code>Production Credentials</code> section.
+						</li>
+						<li>
+							Copy the <code>Access Token</code> and add it into the admin panel under
+							<code>Settings &gt; Payments &gt; Processors &gt; Mercado</code>.
+						</li>
+					</ul>
+				</section><!--//section-->
+
+				<!-- ===== VizzionPay ===== -->
+				<section class="docs-section" id="vizzionpay">
+					<h2 class="section-heading"><a href="#vizzionpay" class="link-primary fw-light no-underline in-doc-link">#</a> VizzionPay (Pix)</h2>
+					<p>
+						VizzionPay accepts one-time Pix payments in BRL for wallet deposits, tips, chat tips, and paid posts, messages, and streams.
+						Buyers scan a QR code or copy a Pix code, and payments are confirmed automatically.
+						Subscriptions and refunds are not handled by this integration; buyers can still top up their wallet with Pix and subscribe using their balance.
+					</p>
+					<ul>
+						<li>Host your site where VizzionPay accepts API requests, in practice on a server in <strong>Brazil</strong>. VizzionPay blocks requests from other countries, and Pix payments then fail with "Pix is unavailable right now".</li>
+						<li>Make sure your VizzionPay merchant account is <strong>active</strong>. While the dashboard shows <code>Produtor não está ativo</code> (Producer not active), complete the activation steps with VizzionPay first; API keys and charges won't work until then.</li>
+						<li>Log in to your <a href="https://app.vizzionpay.com.br" target="_blank" rel="noopener noreferrer">VizzionPay account</a>. In the sidebar, open <code>Integrações</code> (Integrations).</li>
+						<li>Under <strong>Credenciais de API</strong>, click <strong>Nova Credencial</strong> (New credential). Give it a name, tick only <strong>Criar/Consultar Transações</strong> (Create/view transactions), and leave the expiration date empty. The site doesn't need withdrawal, checkout, or account permissions.</li>
+						<li>Click <strong>Criar</strong> and save the displayed public and secret keys immediately; they are shown only once. Leave <strong>IPs Autorizados</strong> empty.</li>
+						<li>In <code>Admin &gt; Settings &gt; Payments &gt; General</code>, set your website currency to <strong>BRL</strong>. Existing prices and balances are not converted, so review them before switching.</li>
+						<li>In <code>Admin &gt; Settings &gt; Payments &gt; Processors &gt; VizzionPay</code>, paste your <strong>Public key</strong> and <strong>Secret key</strong>, then turn on <strong>Enable VizzionPay</strong> and save.</li>
+						<li><strong>Require payer phone number</strong> and <strong>Require payer CPF/CNPJ</strong> are on by default, because VizzionPay accounts can require them; turn one off only if your account doesn't need it. Buyers enter them when paying with Pix and can tick <strong>Remember on this device</strong> to have that browser fill them in next time. The site never stores the CPF/CNPJ. <strong>Disable on checkout</strong> keeps Pix for wallet deposits only.</li>
+						<li>In <code>Admin &gt; Settings &gt; Payments &gt; Limits</code>, set the minimum deposit and tip to at least VizzionPay's minimum charge (R$ 1,15 at the time of writing). VizzionPay also charges a fee per payment, so very small amounts leave little after fees; R$ 5 or more is a practical minimum.</li>
+						<li>Make sure your <a href="#crons">cron jobs</a> are running. They confirm payments whose notification was missed.</li>
+					</ul>
+					<div class="alert alert-info mt-3 small">
+						<p class="mb-0">
+							<i class="fa fa-info-circle mr-2"></i>
+							Payments that can't be confirmed automatically show under <code>Admin &gt; Transactions</code> with the
+							<strong>Manual reconciliation required</strong> filter. Open one and use <strong>Check VizzionPay status</strong>.
+							Refunds are issued from your VizzionPay dashboard.
+						</p>
+					</div>
+				</section><!--//section-->
+
+				<!-- ===== Razorpay ===== -->
+				<section class="docs-section" id="razorpay">
+					<h2 class="section-heading">
+						<a href="#razorpay" class="link-primary fw-light no-underline in-doc-link">#</a> Razorpay
+					</h2>
+
+					<ul>
+						<li>
+							Log in to your Razorpay developer account at the
+							<a href="https://dashboard.razorpay.com/app/dashboard" target="_blank">Razorpay Developer Portal</a>.
+						</li>
+
+						<li>
+							Navigate to
+							<a href="https://dashboard.razorpay.com/app/website-app-settings/business-website-details" target="_blank">
+								Websites &amp; API Keys
+							</a>.
+						</li>
+
+						<li>
+							Create your <b>API Keys</b>.
+						</li>
+
+						<li>
+							Copy the <code>API Key</code> and <code>API Secret Key</code>, then add them in the admin panel under
+							<code>Settings &gt; Payments &gt; Processors &gt; Razorpay</code>.
+						</li>
+
+						<li>
+							To set up your webhooks, navigate to
+							<a href="https://dashboard.razorpay.com/app/website-app-settings/webhooks" target="_blank">Webhooks</a>.
+						</li>
+
+						<li>
+							Click <b>Add New Webhook</b>.
+						</li>
+
+						<li>
+							Copy your <code>Webhook URL</code> from the admin panel and paste it into the <b>Webhook URL</b> field.
+						</li>
+
+						<li>
+							Generate a webhook secret, and enter the same value in both the <b>Secret</b> field on the Razorpay dashboard
+							and in the admin panel under <code>Settings &gt; Payments &gt; Processors &gt; Razorpay</code>.
+						</li>
+
+						<li>
+							Set an <b>Alert Email</b> based on your preference.
+						</li>
+
+						<li>
+							Under <b>Active Events</b>, enable all events under:
+							<code>Payment Events</code>, <code>Refund Events</code>, and <code>Payment_Link Events</code>.
+						</li>
+
+						<li>
+							Click <b>Create Webhook</b>.
+						</li>
+					</ul>
+				</section>
+
+				<!-- ===== MercadoPago ===== -->
+				<section class="docs-section" id="offline-payments">
+					<h2 class="section-heading"><a href="#offline-payments" class="link-primary fw-light no-underline in-doc-link">#</a> Offline Payments</h2>
+					<ul>
+
+						<li>You can set up the offline payments by going to <code>Admin > Settings > Payments > Processors</code>, and select <code>Offline payments</code> under the <code>Payment provider</code> field.</li>
+						<li>In there, you can setup your bank account details or additional details, which users can use to send you manual payments.</li>
+						<li>After a user deposited via manual payments, you will be able to preview his request over <code>Admin > Money > Payment Request</code>. <!--You will be also email-notified.--></li>
+						<li>If you confirm the money have been received, you can approve the user request. He will then be notified that the request has been approved or not.</li>
+					</ul>
+
+				</section><!--//section-->
+
+
+
+				<section class="docs-section" id="withdrawals">
+					<h2 class="section-heading">Withdrawals</h2>
+					<p>Withdrawals can be done either manually, EG: you send the money yourself to the creator via selected/allowed payment providers, or automatically, via Stripe Connect, where users go through Stripe onboarding flow.</p>
+				</section><!--//docs-article-->
+
+				<!-- Manual Withdrawals Section -->
+				<section class="docs-section" id="manual-withdrawals">
+					<h2 class="section-heading">
+						<a href="#manual-withdrawals" class="link-primary fw-light no-underline in-doc-link">#</a> Manual Withdrawals
+					</h2>
+					<ul>
+						<li>
+							Navigate to <code>Admin > Settings > Payments > Withdrawal</code> to enable the available manual payout methods and other details.
+						</li>
+						<li>
+							Users can create new withdrawal requests over <code>User menu > Wallet > Withdrawals</code>, filling in the required data based on the provider (e.g., PayPal, Bank Account, etc.).
+						</li>
+						<li>
+							You can preview the request in the admin panel, over at <code>Admin > Money > Withdrawals</code>, process the payout, and approve or disapprove the request. You will also receive an email notification when a withdrawal request is made.
+						</li>
+						<li>
+							Users will be notified when their request is approved or disapproved.
+						</li>
+					</ul>
+				</section><!--//section-->
+
+				<!-- Stripe Connect Section -->
+				<section class="docs-section" id="stripe-connect">
+					<h2 class="section-heading">
+						<a href="#stripe-connect" class="link-primary fw-light no-underline in-doc-link">#</a> Stripe Connect Withdrawals
+					</h2>
+					<ul>
+						<li>
+							If you haven't already, <a href="https://dashboard.stripe.com/register" target="_blank">create a Stripe account</a> and add all required details.
+						</li>
+						<li>
+							Log in to your Stripe account and navigate to the <a href="https://dashboard.stripe.com/dashboard" target="_blank">Stripe Dashboard</a>.
+						</li>
+						<li>
+							Go to <code>Settings > Connect settings</code> and enable Stripe Connect by agreeing to the terms and conditions.
+						</li>
+						<li>
+							Set up your <a href="https://dashboard.stripe.com/test/settings/connect/onboarding-interface" target="_blank">branding</a>, including logos and colors, to customize the onboarding experience.
+						</li>
+						<li>
+							Navigate to the <a href="https://dashboard.stripe.com/test/settings/connect/payouts/external_accounts" target="_blank">Payout settings</a> page:
+							<ul>
+								<li><strong>External Accounts Tab:</strong>
+									<ul>
+										<li>Require at least one bank account? -> Recommended: <code>Yes</code></li>
+										<li>Allow debit cards? -> Optional</li>
+										<li>
+											Under <code>Stripe-hosted onboarding for Custom accounts</code>, set
+											<code>Collect external account information for Custom accounts</code> to <code>Yes</code>.
+										</li>
+									</ul>
+								</li>
+								<li><strong>Payout Schedules Tab:</strong>
+									<ul>
+										<li>Disable <code>Allow accounts to manage their payout schedule</code>, as payouts are created manually.</li>
+									</ul>
+								</li>
+								<li><strong>Alternative Currency Payouts Tab:</strong>
+									<ul>
+										<li>Enable <code>Allow accounts to receive payouts in alternative currencies</code> for users with accounts in different currencies.</li>
+									</ul>
+								</li>
+							</ul>
+						</li>
+						<li>
+							Set up a webhook endpoint:
+							<ul>
+								<li>Go to <a href="https://dashboard.stripe.com/webhooks" target="_blank">Developers > Webhooks</a>.</li>
+								<li>
+									Configure the following settings:
+									<ul>
+										<li>Endpoint URL: Found in <code>Admin > Settings > Payments > Withdrawals</code>.</li>
+										<li>Listen to: <code>Events on Connected accounts</code>.</li>
+										<li>Events to listen: <code>account.updated, payout.canceled, payout.failed, payout.paid</code>.</li>
+									</ul>
+								</li>
+								<li>Click <code>Add endpoint</code> and copy the <code>Signing secret</code> into the admin panel under
+									<code>Settings > Payments > Withdrawals > Stripe Connect Webhooks Secret</code>.
+								</li>
+							</ul>
+						</li>
+						<li>
+							Enable Stripe Connect for withdrawals in the admin panel by toggling
+							<code>Enable Stripe Connect for withdrawals</code>.
+						</li>
+					</ul>
+					<div class="alert alert-info mt-3 small">
+						<p><i class="fa fa-info-circle"></i>
+
+							Stripe Connect restricts certain high-risk platforms.
+							Since this platform uses Stripe Connect with Custom accounts, ensure you meet
+							<a href="https://docs.stripe.com/connect/custom-accounts#requirements" target="_blank">their requirements</a>.
+
+						</p>
+					</div>
+				</section><!--//section-->
+
+
+				<section class="docs-section" id="crons">
+					<h2 class="section-heading"> Cron Setup</h2>
+					<p>
+						In order for the platform to function fully, including payment processing,
+						emails, offers, and more, you need to set up the following cron job.
+					</p>
+
+					<p>
+						Copy the scheduler command from <code>Admin &gt; System Health</code>. Use your host’s full PHP 8.3+ CLI path with the required extensions; replace the example paths below.
+					</p>
+
+					<pre><code class="language-bash">* * * * * cd /path-to-your-project &amp;&amp; /path/to/php8.3 artisan schedule:run &gt;&gt; /dev/null 2&gt;&amp;1</code></pre>
+
+					<p>
+						Some hosting panels might require the cron command in a different format.
+						For panels that require absolute paths, use the same PHP 8.3+ executable:
+					</p>
+
+					<pre><code class="language-bash">* * * * * /path/to/php8.3 /path-to-your-project/artisan schedule:run &gt;&gt; /dev/null 2&gt;&amp;1</code></pre>
+
+					<p>Other hosting panels with have you set the task interval out of their own UI, so you might end up using a command that doesn't include the <code>* * * * *</code> prefix.</p>
+
+					<h5 class="mt-4">
+						Ensure Cron Jobs Are Running
+					</h5>
+					<p>
+						Cron jobs are crucial for payments, emails, and other scheduled tasks.</p>
+					<ul>
+
+						<li>Ensure they’re not returning any errors by manually running
+							<code>/path/to/php8.3 /path-to-your-project/artisan schedule:run</code> via <code>CLI</code>.</li>
+						<li>Check that <code>storage/logs/cronjobs.log</code> exists within 24h since the task has been setup.</li>
+						<li>Keep the scheduler running every minute. It drains saved attachment cleanup jobs even in inline mode, and checks interrupted video processing and delayed media-moderation callbacks.</li>
+					</ul>
+
+					<div class="alert alert-info mt-3 small">
+						<p class="mb-1">
+							<i class="fa fa-info-circle mr-2"></i>
+							For more info on setting up cron jobs:
+						</p>
+						<ul class="mb-0">
+							<li class="py-1">
+								<a href="https://docs.cpanel.net/cpanel/advanced/cron-jobs/#add-a-cron-job"
+								   target="_blank">
+									cPanel - Add a Cron Job
+								</a>
+							</li>
+							<li class="py-1">
+								<a href="https://docs.plesk.com/en-US/obsidian/administrator-guide/server-administration/scheduling-tasks.64993/"
+								   target="_blank">
+									Plesk - Scheduling Tasks
+								</a>
+							</li>
+							<li class="py-1">
+								For VPS servers, add the line to
+								<code>/etc/crontab</code>. Depending on your distribution,
+								you might need to specify the user as well.
+							</li>
+						</ul>
+					</div>
+				</section><!--//section-->
+
+				<section class="docs-section" id="queue">
+					<h2 class="section-heading">
+						<a href="#queue" class="link-primary fw-light no-underline in-doc-link">#</a> Queue
+					</h2>
+					<p>
+						The application queue controls how background work runs for video processing,
+						media moderation, and future jobs. Configure it from
+						<code>Admin &gt; Settings &gt; Runtime &gt; Queue</code>.
+					</p>
+					<ul>
+						<li><strong>Inline request</strong> runs immediately while the user waits. This is the safest default for shared hosting.</li>
+						<li><strong>Deferred after response</strong> sends the page response first, then runs in the same PHP process.</li>
+						<li><strong>Spawned background process</strong> starts a separate PHP CLI process. Your host must allow process spawning.</li>
+						<li><strong>Queue worker</strong> stores durable jobs for a Laravel worker. Use this for larger sites or long scans.</li>
+					</ul>
+					<p>
+						Spawned processes and workers must use PHP 8.3+ with the required extensions. Use your host’s full PHP executable path in cron and worker commands.
+					</p>
+					<p>
+						When using <strong>Queue worker</strong>, choose Database, Redis, or Amazon SQS,
+						then copy the worker command shown in the admin panel. Redis and SQS can store
+						jobs remotely, but a running application worker is still required to execute them.
+					</p>
+					<p>
+						The Queue page includes a setup explanation, a generated worker command, and a test
+						that dispatches a real job. On shared hosting, use inline mode, spawned mode if your
+						host supports it, or a cron worker with <code>--stop-when-empty</code>.
+					</p>
+					<p>
+						If you use queue workers, restart them after updates or queue/media setting changes:
+						<code>/path/to/php8.3 artisan queue:restart</code> (replace the PHP path).
+					</p>
+				</section><!--//section-->
+
+
+				<section class="docs-section" id="emails">
+					<h2 class="section-heading">
+						Emails
+					</h2>
+					<p>
+						You can choose among three main email drivers—Mailgun (via API), SMTP, or PHP’s
+						<code>mail()</code> function, if available. There’s also a logging driver
+						option for debugging.
+					</p>
+					<p>
+						All email-related settings are located under
+						<code>Admin &gt; Settings &gt; Emails</code>. Below is a quick summary:
+					</p>
+					<ol>
+						<li>
+							<strong>Mail from name:</strong> The display name used when sending emails.
+						</li>
+						<li>
+							<strong>Mail from address:</strong> The sending address
+							(e.g., <code>no-reply@domain.com</code>).
+						</li>
+					</ol>
+				</section><!--//section-->
+
+				<!-- ===== Log Driver ===== -->
+				<section class="docs-section" id="emails-log-driver">
+					<h2 class="section-heading">
+						<a href="#emails-log-driver" class="link-primary fw-light no-underline in-doc-link">#</a> Log Driver
+					</h2>
+					<p>
+						The Log driver is mostly used for debugging. Any outgoing emails are
+						recorded in <code>storage/logs/laravel.log</code> instead of being sent.
+					</p>
+				</section><!--//section-->
+
+				<!-- ===== Sendmail Driver ===== -->
+				<section class="docs-section" id="emails-sendmail-driver">
+					<h2 class="section-heading">
+						<a href="#emails-sendmail-driver" class="link-primary fw-light no-underline in-doc-link">#</a> Sendmail Driver
+					</h2>
+					<p>
+						This driver relies on the PHP <code>mail()</code> function being active.
+						Many cPanel-based shared hosting providers enable it by default.
+					</p>
+				</section><!--//section-->
+
+				<!-- ===== Mailgun Driver ===== -->
+				<section class="docs-section" id="emails-mailgun-driver">
+					<h2 class="section-heading">
+						<a href="#emails-mailgun-driver" class="link-primary fw-light no-underline in-doc-link">#</a> Mailgun Driver
+					</h2>
+					<p>
+						Mailgun is an API-based service. To use it, you’ll need:
+					</p>
+					<ol>
+						<li>
+							<strong>Mailgun domain</strong> – The custom domain/subdomain you set
+							up on Mailgun, along with valid DNS records.
+						</li>
+						<li>
+							<strong>Mailgun secret</strong> –
+							<a href="https://help.mailgun.com/hc/en-us/articles/203380100-Where-Can-I-Find-My-API-Key-and-SMTP-Credentials-"
+							   target="_blank" rel="nofollow">
+								Domain API key
+							</a>
+						</li>
+						<li>
+							<strong>Mailgun endpoint</strong> – Typically
+							<code>api.mailgun.net</code> for US or
+							<code>api.eu.mailgun.net</code> for EU.
+						</li>
+					</ol>
+				</section><!--//section-->
+
+				<!-- ===== SMTP Driver ===== -->
+				<section class="docs-section" id="emails-smtp-driver">
+					<h2 class="section-heading">
+						<a href="#emails-smtp-driver" class="link-primary fw-light no-underline in-doc-link">#</a> SMTP Driver
+					</h2>
+					<p>
+						Using SMTP requires the following:
+					</p>
+					<ol>
+						<li>
+							<strong>SMTP Host</strong> – e.g., your mail server’s hostname or IP
+						</li>
+						<li>
+							<strong>SMTP Port</strong> –
+							<code>587</code> (TLS) or <code>465</code> (SSL), depending on provider
+						</li>
+						<li>
+							<strong>SMTP Encryption</strong> – <code>TLS</code> or <code>SSL</code>
+						</li>
+						<li>
+							<strong>SMTP Username</strong>
+						</li>
+						<li>
+							<strong>SMTP Password</strong>
+						</li>
+					</ol>
+
+					<!-- ===== Notes/Alerts ===== -->
+					<div class="alert alert-info mt-2 small">
+						<p class="mb-1">
+							<i class="fa fa-info-circle mr-2"></i>
+							<strong>Notes:</strong>
+						</p>
+						<ul class="mb-0">
+							<li class="py-1">
+								To test email configuration, create a new user account and see if
+								a confirmation or welcome email is successfully generated.
+								If misconfigured, you may get a 500 error (though the user
+								might still be created in your database).
+							</li>
+							<li class="py-1">
+								All drivers are fine if configured properly,
+								but Mailgun via API often yields the fastest send times.
+							</li>
+							<li class="py-1">
+								Some hosting providers, DigitalOcean included, might block the SMTP outbound ports, like <span class="fw-bold">25</span> , <span class="fw-bold">465</span> or <span class="fw-bold">587</span>, so you might need to reach out to your hosting provider and have them unblocked.
+							</li>
+						</ul>
+					</div><!--//alert-->
+
+				</section><!--//section-->
+
+				<!-- ===== Websockets Overview ===== -->
+				<section class="docs-section" id="websockets">
+					<h2 class="section-heading">
+						Websockets
+					</h2>
+					<p>
+						The platform utilizes Websockets to provide real-time capabilities, such as instant messaging and live notifications.
+						Follow the respective driver setup instructions below to configure Websockets for your platform.
+					</p>
+				</section><!--//section-->
+
+				<!-- ===== Pusher Websockets ===== -->
+				<section class="docs-section" id="websockets-pusher">
+					<h2 class="section-heading">
+						<a href="#websockets-pusher" class="link-primary fw-light no-underline in-doc-link">#</a> Pusher Websockets
+					</h2>
+					<p>
+						Pusher is a managed Websockets service, offering simplicity and reliability. To set it up:
+					</p>
+					<ol>
+						<li>
+							Log in to the <a href="https://dashboard.pusher.com/" target="_blank">Pusher Dashboard</a> and navigate to the
+							<a href="https://dashboard.pusher.com/channels" target="_blank">Channels</a> category.
+						</li>
+						<li>
+							Click <code>Create app</code>, then provide a <code>Name</code> and choose a <code>Cluster Region</code> based on your preference.
+						</li>
+						<li>
+							Access your app details, or visit <a href="https://dashboard.pusher.com/apps" target="_blank">Apps</a> and select your app.
+						</li>
+						<li>
+							Copy the <code>App ID</code>, <code>Key</code>, <code>Secret</code>, and <code>Cluster</code> values from Pusher,
+							then save them to the admin panel under <code>Admin > Settings > Websockets</code>.
+						</li>
+					</ol>
+
+					<div class="alert alert-info mt-2 small">
+						<p>
+							<i class="fa fa-exclamation-circle"></i>
+							<strong>Note:</strong> When using Pusher-based Websockets, the maximum message length is limited to 800 characters.
+						</p>
+					</div>
+				</section><!--//section-->
+
+				<!-- ===== Soketi Websockets ===== -->
+				<section class="docs-section" id="soketi">
+					<h2 class="section-heading">
+						<a href="#soketi" class="link-primary fw-light no-underline in-doc-link">#</a> Soketi Websockets
+					</h2>
+					<p>
+						Soketi is a self-hosted alternative to Pusher, offering cost-effectiveness and greater control. To configure Soketi:
+					</p>
+					<ol>
+						<li>
+							Change the <code>Websockets driver</code> to Soketi in the admin panel.
+						</li>
+						<li>
+							Add your configured <code>Host</code>, <code>Port</code>, <code>App ID</code>, <code>App Key</code>, and <code>App Secret</code>.
+						</li>
+						<li>
+							If your Soketi instance uses TLS, enable the <code>Use TLS for Soketi</code> toggle in the admin panel and set the port to <code>443</code>.
+						</li>
+					</ol>
+
+					<div class="alert alert-info mt-2 small">
+						<p>
+							<i class="fa fa-info-circle"></i>
+							<strong>Note:</strong> Ensure your Soketi server is running and accessible. Proper configuration is essential for reliable performance.
+						</p>
+					</div>
+				</section><!--//section-->
+
+				<section class="docs-section" id="storage">
+
+					<header class="docs-header">
+						<h2 class="section-heading">Storage providers</h2>
+					</header>
+
+					<p>If you don't want to be using the default <code>local</code> storage system, you can use wide range of scalable storage providers for storing your user-uploaded files, improving site I/O load,  response time and security.</p>
+
+
+					<div class="table-responsive mb-4">
+						<table class="table table-bordered">
+							<thead class="theme-bg-light">
+							<tr>
+								<th scope="col">Provider</th>
+								<th scope="col">Storage</th>
+								<th scope="col">CDN</th>
+								<th scope="col">SignedUrls</th>
+								<th scope="col">Restricted content</th>
+							</tr>
+							</thead>
+							<tbody>
+							<tr>
+								<td><a href="#s3">AWS</a></td>
+								<td><span class="text-success"><i class="fa fa-check"></i></span> </td>
+								<td><span class="text-success"><i class="fa fa-check"></i></span> </td>
+								<td><span class="text-success"><i class="fa fa-check"></i></span> </td>
+								<td>
+
+																		<span class="text-warning" data-bs-toggle="tooltip" data-bs-placement="top" title="Limited use. Vendor's TOS must be checked for your use case.">
+										<i class="fa fa-warning"></i>
+									</span>
+
+								</td>
+							</tr>
+							<tr>
+								<td><a href="#do-spaces">DigitalOcean spaces</a></td>
+								<td><span class="text-success"><i class="fa fa-check"></i></span> </td>
+								<td><span class="text-danger"><i class="fa fa-times"></i></span> </td>
+								<td><span class="text-danger"><i class="fa fa-times"></i></span> </td>
+								<td>
+																	<span class="text-warning" data-bs-toggle="tooltip" data-bs-placement="top" title="Limited use. Vendor's TOS must be checked for your use case.">
+										<i class="fa fa-warning"></i>
+									</span>
+								</td>
+							</tr>
+							<tr>
+								<td><a href="#backblaze-b2">Backblaze B2</a></td>
+								<td><span class="text-success"><i class="fa fa-check"></i></span> </td>
+								<td><span class="text-success"><i class="fa fa-check"></i></span> </td>
+								<td><span class="text-danger"><i class="fa fa-times"></i></span> </td>
+								<td>
+									<span class="text-warning" data-bs-toggle="tooltip" data-bs-placement="top" title="Limited use. Vendor's TOS must be checked for your use case.">
+										<i class="fa fa-warning"></i>
+									</span>
+								</td>
+							</tr>
+							<tr>
+								<td><a href="#pushrcdn">PushrCDN</a></td>
+								<td><span class="text-success"><i class="fa fa-check"></i></span> </td>
+								<td><span class="text-success"><i class="fa fa-check"></i></span> </td>
+								<td><span class="text-danger"><i class="fa fa-times"></i></span> </td>
+								<td><span class="text-success"><i class="fa fa-check"></i></span> </td>
+							</tr>
+							<tr>
+								<td><a href="#minio">Minio</a></td>
+								<td><span class="text-success"><i class="fa fa-check"></i></span> </td>
+								<td><span class="text-success"><i class="fa fa-check"></i></span> </td>
+								<td><span class="text-success"><i class="fa fa-check"></i></span> </td>
+								<td><span class="text-success"><i class="fa fa-check"></i></span> </td>
+							</tr>
+							<tr>
+								<td><a href="#wasabi">Wasabi</a></td>
+								<td><span class="text-success"><i class="fa fa-check"></i></span> </td>
+								<td><span class="text-danger"><i class="fa fa-times"></i></span> </td>
+								<td><span class="text-danger"><i class="fa fa-times"></i></span> </td>
+								<td>
+									<span class="text-warning" data-bs-toggle="tooltip" data-bs-placement="top" title="Limited use. Vendor's TOS must be checked for your use case.">
+										<i class="fa fa-warning"></i>
+									</span>
+								</td>
+							</tr>
+							<tr>
+								<td><a href="#r2">Cloudflare</a></td>
+								<td><span class="text-success"><i class="fa fa-check"></i></span> </td>
+								<td><span class="text-success"><i class="fa fa-check"></i></span> </td>
+								<td><span class="text-danger"><i class="fa fa-times"></i></span> </td>
+								<td>
+									<span class="text-warning" data-bs-toggle="tooltip" data-bs-placement="top" title="Limited use. Vendor's TOS must be checked for your use case.">
+										<i class="fa fa-warning"></i>
+									</span>
+								</td>
+							</tr>
+							</tbody>
+						</table>
+					</div>
+
+
+				</section>
+
+				<section class="docs-section" id="s3">
+					<h2 class="section-heading">
+						<a href="#s3" class="link-primary fw-light no-underline in-doc-link">#</a>
+						Amazon's S3
+					</h2>
+					<p>
+						Use our AWS S3 implementation (including CloudFront and CloudFront Signed URLs) for faster and more secure delivery via pre-signed URLs.
+					</p>
+
+					<!-- S3 Subsection -->
+					<h3 id="s3-storage">S3 Storage</h3>
+					<p>Follow these steps to upload and configure your data on Amazon S3:</p>
+					<ol>
+						<li>
+							<strong>Create an S3 Bucket:</strong>
+							<ol>
+								<li>Go to the <a href="https://aws.amazon.com/console/" target="_blank">AWS Console</a> and log in or create an account.</li>
+								<li>Search for <strong>S3</strong> and click <code>Buckets &gt; Create bucket</code>.</li>
+								<li>Set a <code>Bucket name</code> and <code>Region</code>.</li>
+								<li>Enable <code>ACLs</code> and disable <code>Block all public access</code>.</li>
+								<li>
+									Acknowledge the warning:
+									<code>I acknowledge that the current settings might result in this bucket and the objects within becoming public</code>.
+								</li>
+								<li>Click <strong>Create bucket</strong>.</li>
+							</ol>
+						</li>
+						<li>
+							<strong>Create an IAM User with S3 Permissions:</strong>
+							<ol>
+								<li>Go to <code>IAM &gt; Access management &gt; Users</code> and click <strong>Add users</strong>.</li>
+								<li>Assign a <code>Username</code> and choose <code>Attach policies directly</code>.</li>
+								<li>Select <code>AmazonS3FullAccess</code> and proceed.</li>
+								<li>After creation, open the user page and generate an <strong>Access key</strong> under <strong>Security credentials</strong>.</li>
+								<li>Copy the <code>Access Key ID</code> and <code>Secret Access Key</code>. You won’t be able to see the secret again later.</li>
+							</ol>
+						</li>
+						<li>
+							<strong>Set CORS Configuration:</strong>
+							<ol>
+								<li>Select your bucket and go to the <strong>Permissions</strong> tab.</li>
+								<li>Scroll down to <strong>Cross-origin resource sharing (CORS)</strong> and click <strong>Edit</strong>.</li>
+								<li>Paste the following JSON config and save:
+									<pre><code class="language-json">[
+    {
+        "AllowedHeaders": ["*"],
+        "AllowedMethods": ["GET"],
+        "AllowedOrigins": ["*"],
+        "ExposeHeaders": [],
+        "MaxAgeSeconds": 3000
+    }
+]</code></pre>
+								</li>
+							</ol>
+							<div class="alert alert-info small mt-2">
+								<i class="fa fa-info-circle me-1"></i>
+								You can restrict <code>AllowedOrigins</code> to your actual domain for better security (e.g., <code>["https://yourdomain.com"]</code>).
+							</div>
+						</li>
+						<li>
+							<strong>Configure S3 in the Admin Panel:</strong>
+							<ol>
+								<li>Go to <code>Admin &gt; Settings &gt; Storage</code>.</li>
+								<li>Fill in the <code>Bucket name</code>, <code>AWS Access Key ID</code>, and <code>AWS Secret Access Key</code>.</li>
+							</ol>
+						</li>
+					</ol>
+
+
+
+
+					<!-- CloudFront Subsection -->
+					<h3 id="s3-cloudfront">S3 + CloudFront</h3>
+					<p>Use CloudFront to distribute your content globally:</p>
+					<ol>
+						<li>
+							Search for <strong>CloudFront</strong> in the AWS Console and go to
+							<code>Distributions > Create distribution</code>.
+						</li>
+						<li>
+							Copy the <code>Distribution domain name</code> (e.g., <code>abc123.cloudfront.net</code>) and configure it in
+							<code>Admin > Settings > Storage</code> under <code>Aws CloudFront Domain Name</code>.
+						</li>
+						<li>
+							Adjust your <strong>CDN Distribution Origin</strong> settings:
+							<ul>
+								<li>Open your distribution and navigate to the <strong>Origins</strong> tab.</li>
+								<li>Edit your origin and set <code>Origin access</code> to <code>Origin access control settings</code>.</li>
+								<li>Under <strong>Origin Access Control</strong>:
+									<ul>
+										<li>Click <strong>Create new OAC</strong> and keep the default settings.</li>
+										<li>Click <strong>Create</strong>.</li>
+									</ul>
+								</li>
+								<li>Select the newly created OAC from the dropdown list.</li>
+								<li>Click <strong>Save changes</strong>.</li>
+							</ul>
+						</li>
+						<li>
+							Update the S3 bucket policy to allow CloudFront access while retaining IAM user write permissions:
+							<pre><code class="language-json">{
+    "Version": "2008-10-17",
+    "Statement": [
+        {
+            "Sid": "AllowCloudFrontAccess",
+            "Effect": "Allow",
+            "Principal": {"Service": "cloudfront.amazonaws.com"},
+            "Action": "s3:GetObject",
+            "Resource": "arn:aws:s3:::your-bucket-name/*",
+            "Condition": {
+                "StringEquals": {
+                    "AWS:SourceArn": "arn:aws:cloudfront::your-account-id:distribution/your-cdn-distribution-id"
+                }
+            }
+        },
+        {
+            "Sid": "AllowIAMUserWrite",
+            "Effect": "Allow",
+            "Principal": {"AWS": "arn:aws:iam::your-account-id:user/your-iam-user-name"},
+            "Action": "s3:PutObject",
+            "Resource": "arn:aws:s3:::your-bucket-name/*"
+        }
+    ]
+}</code></pre>
+						</li>
+						<li>
+							Adjust <strong>Bucket Access Settings</strong>:
+							<ul>
+								<li>Disable <strong>Block all public access</strong>.</li>
+								<li>
+									Manually select options to allow write access for IAM users while restricting object access to CloudFront.
+									<br>
+									Disable <b>Block all public access</b> and <b>enable</b> all the options manually except <code>Block public access to buckets and objects granted through new access control lists (ACLs)</code>
+								</li>
+							</ul>
+						</li>
+					</ol>
+
+					<!-- Signed URLs Subsection -->
+					<h3 id="s3-cloudfront-signed-urls">S3 + CloudFront + Signed URLs</h3>
+					<p>Follow these steps to use signed URLs for secure access:</p>
+					<ol>
+						<li>
+							<strong>Create a key pair (e.g., via OpenSSL):</strong>
+							<div class="alert alert-info my-2">
+								<i class="fa fa-info-circle mr-2"></i>
+								The steps below use OpenSSL as an example. There are other methods as well.
+							</div>
+							<ul>
+								<li>Generate a private key: <code>openssl genrsa -out private_key.pem 2048</code></li>
+								<li>Extract the public key: <code>openssl rsa -pubout -in private_key.pem -out public_key.pem</code></li>
+							</ul>
+						</li>
+						<li>
+							<strong>Upload the public key to CloudFront:</strong>
+							<ul>
+								<li>
+									Log into
+									<a href="https://console.aws.amazon.com/cloudfront/v3/home" target="_blank">
+										CloudFront console
+									</a>.
+								</li>
+								<li>Go to <code>Key management > Public keys > Create public key</code>.</li>
+								<li>Paste the contents of <code>public_key.pem</code> and save.</li>
+								<li>
+									Copy the <strong>Public Key ID</strong> after adding. This is your
+									<code>Key-Pair-Id</code> (and corresponds to
+									<code>Aws CloudFront Key Pair Id</code> in the admin panel).
+								</li>
+							</ul>
+						</li>
+						<li>
+							<strong>Create a key group:</strong>
+							<ul>
+								<li>Go to <code>Key management > Key groups > Create key group</code>.</li>
+								<li>Add the uploaded public key to the group and save.</li>
+							</ul>
+						</li>
+						<li>
+							<strong>Link the key group to your distribution:</strong>
+							<ul>
+								<li>Open your distribution settings and edit the behavior for the desired path.</li>
+								<li>Enable <strong>Restrict Viewer Access</strong> and select the trusted key group.</li>
+							</ul>
+						</li>
+						<li>
+							Navigate to <strong>Admin &gt; Settings &gt; Storage</strong> in your admin panel.
+						</li>
+						<ul>
+							<li>Add the following:</li>
+							<ul>
+								<li><strong>Key-Pair-Id:</strong> Your CloudFront Public Key ID.</li>
+								<li>
+									Path to <strong>private_key.pem:</strong> The file path where your private key is stored
+									(e.g., <code>private_key.pem</code> if it’s in the root directory).
+								</li>
+							</ul>
+							<li>Enable <strong>CloudFront PreSigned URLs</strong>.</li>
+						</ul>
+
+					</ol>
+					<p>
+						For more information, refer to the official
+						<a href="https://docs.aws.amazon.com/AmazonCloudFront/latest/DeveloperGuide/PrivateContent.html" target="_blank">
+							AWS documentation on private content with signed URLs
+						</a>.
+					</p>
+				</section>
+
+
+
+				<!-- ===== Wasabi ===== -->
+				<section class="docs-section" id="wasabi">
+					<h2 class="section-heading"><a href="#wasabi" class="link-primary fw-light no-underline in-doc-link">#</a> Wasabi</h2>
+					<p>
+						If you prefer using Wasabi, change the driver in
+						<code>Admin &gt; Settings &gt; Storage &gt; Driver</code>.
+						Then add your Wasabi credentials (found on their website).
+					</p>
+					<p>
+						You must also add the following policy to your Wasabi bucket:
+					</p>
+					<pre><code class="language-json">{
+  "Version": "2012-10-17",
+  "Statement": [
+    {
+      "Sid": "AllowPublicRead",
+      "Effect": "Allow",
+      "Principal": {
+        "AWS": "*"
+      },
+      "Action": "s3:GetObject",
+      "Resource": "arn:aws:s3:::your-bucket-name/*"
+    }
+  ]
+}
+</code>
+</pre>
+
+					<div class="alert alert-info mt-2 mb-0 small">
+						<p class="mb-1">
+							<i class="fa fa-info-circle mr-2"></i>
+							<strong>Notes:</strong>
+						</p>
+						<ul class="mb-0">
+							<li class="py-1">
+								Make sure your account is validated so buckets can be public.
+							</li>
+							<li class="py-1">
+								Wasabi buckets <em>cannot</em> have dots in their names
+							</li>
+						</ul>
+					</div>
+
+				</section><!--//section-->
+
+
+				<!-- ===== DigitalOcean Spaces ===== -->
+				<section class="docs-section" id="do-spaces">
+					<h2 class="section-heading"><a href="#do-spaces" class="link-primary fw-light no-underline in-doc-link">#</a> DigitalOcean Spaces</h2>
+					<p>
+						If you want to use
+						<a href="https://m.do.co/c/dec4efd6a4d7">DigitalOcean Spaces</a>,
+						select it under
+						<code>Admin &gt; Settings &gt; Storage &gt; Driver</code>.
+						Then follow these steps:
+					</p>
+					<ol>
+						<li>
+							Create a new
+							<a href="https://cloud.digitalocean.com/account/api/tokens" target="_blank">
+								Spaces access key
+							</a> and save the key/secret.
+						</li>
+						<li>
+							In <code>Admin &gt; Settings &gt; Storage</code>, add your new
+							<code>DO Access Key</code> and <code>DO Secret Key</code>.
+						</li>
+						<li>
+							Go to <a href="https://cloud.digitalocean.com/spaces">Spaces</a> and create a new space.
+							Defaults should be fine.
+						</li>
+						<li>
+							Once created, you’ll see a URL like
+							<code>https://{bucket-name}.{region}.digitaloceanspaces.com</code>.
+						</li>
+						<li>
+							For <code>DO Bucket</code>, use <code>{bucket-name}</code>,
+							and for <code>DO Region</code>, use <code>{region}</code>.
+						</li>
+					</ol>
+					<ul class="mb-0">
+						<li class="py-1">
+							Make sure you add your endpoint/cdn domain to the CORS policy.
+						</li>
+					</ul>
+
+					<div class="alert alert-info mt-2 mb-0 small">
+						<p class="mb-1">
+							<i class="fa fa-info-circle mr-2"></i>
+							<strong>Notes:</strong>
+						</p>
+						<ul class="mb-0">
+							<li class="py-1">
+								Make sure you add your endpoint/cdn domain to the CORS policy.
+							</li>
+						</ul>
+					</div>
+
+				</section><!--//section-->
+
+
+				<!-- ===== Backblaze B2 ===== -->
+				<section class="docs-section" id="backblaze-b2">
+					<h2 class="section-heading">
+						<a href="#backblaze-b2" class="link-primary fw-light no-underline in-doc-link">#</a> Backblaze B2
+					</h2>
+					<p>
+						Backblaze B2 is S3-compatible, so it can be used as a storage driver for uploaded
+						images, videos, avatars, covers, and other user assets. In the admin panel, select
+						<strong>Backblaze B2</strong> under
+						<code>Admin &gt; Settings &gt; Storage &gt; Driver</code>.
+					</p>
+
+					<h3>Create the bucket</h3>
+					<ol>
+						<li>
+							Sign in to
+							<a href="https://secure.backblaze.com/user_signin.htm" target="_blank">Backblaze</a>
+							and make sure B2 Cloud Storage is enabled on your account.
+						</li>
+						<li>
+							Go to <code>B2 Cloud Storage &gt; Buckets</code> and create a new bucket.
+						</li>
+						<li>
+							Set the bucket type to <strong>Public</strong> if uploaded files should be served
+							directly by the site or through a CDN.
+						</li>
+						<li>
+							After the bucket is created, open its details and copy the S3 endpoint. It looks like:
+							<code>https://s3.us-east-005.backblazeb2.com</code>.
+						</li>
+					</ol>
+
+					<h3>Create an application key</h3>
+					<ol>
+						<li>
+							Go to <code>B2 Cloud Storage &gt; Application Keys</code>.
+						</li>
+						<li>
+							Create a new key. You can allow access to all buckets, or restrict it to the bucket
+							you created for the site.
+						</li>
+						<li>
+							If you restrict the key to one bucket, enable
+							<strong>Allow List All Bucket Names</strong>. This helps S3-compatible tools and
+							the storage validation check list the bucket correctly.
+						</li>
+						<li>
+							Copy the <code>keyID</code> and <code>applicationKey</code>. The application key
+							is shown only once.
+						</li>
+					</ol>
+
+					<h3>Fill in the admin settings</h3>
+					<p>
+						In <code>Admin &gt; Settings &gt; Storage</code>, select <strong>Backblaze B2</strong>
+						and fill in:
+					</p>
+					<ul>
+						<li><code>Application key ID</code>: the Backblaze <code>keyID</code>.</li>
+						<li><code>Application key</code>: the Backblaze <code>applicationKey</code>.</li>
+						<li><code>Bucket name</code>: your B2 bucket name.</li>
+						<li><code>Region</code>: the region from the endpoint, for example <code>us-east-005</code>.</li>
+						<li><code>Endpoint URL</code>: the full S3 endpoint, for example <code>https://s3.us-east-005.backblazeb2.com</code>.</li>
+						<li>
+							<code>Custom URL</code>: optional. Use this only if you serve the bucket through a CDN
+							or custom domain, for example <code>https://media.yourdomain.com</code>.
+						</li>
+					</ul>
+
+					<h3>Allow your site in CORS rules</h3>
+					<p>
+						Backblaze B2 also needs a CORS rule for your website domain. Without it, public files
+						may upload correctly, but admin previews, file manager assets, or browser-based asset
+						requests can fail because the browser blocks cross-origin access.
+					</p>
+					<ol>
+						<li>
+							In Backblaze, open your bucket and click <strong>CORS Rules</strong>.
+						</li>
+						<li>
+							Choose <strong>Share everything in this bucket with this one origin</strong>.
+						</li>
+						<li>
+							Enter your site origin, for example <code>https://yourdomain.com</code>.
+							Use only the scheme and domain, without a path.
+						</li>
+						<li>
+							If your admin panel is served from a different subdomain, add that origin too.
+							For example, add <code>https://admin.yourdomain.com</code> if the public site
+							and admin panel do not share the same origin.
+						</li>
+						<li>
+							If you are using a CDN or custom storage URL, make sure the CDN/custom domain is
+							also allowed wherever your setup requires browser access.
+						</li>
+					</ol>
+
+					<div class="alert alert-info mt-2 small">
+						<p class="mb-1">
+							<i class="fa fa-info-circle mr-2"></i>
+							<strong>Notes:</strong>
+						</p>
+						<ul class="mb-0">
+							<li class="py-1">
+								Backblaze B2 controls public access at the bucket level. If the bucket is private,
+								public media URLs will not load unless you put a signed/CDN layer in front of it.
+							</li>
+							<li class="py-1">
+								For CDN delivery, Backblaze commonly supports Cloudflare and Fastly in front of B2.
+								Add the CDN/custom domain to <code>Custom URL</code> only after it is working.
+							</li>
+							<li class="py-1">
+								The endpoint should not include the bucket name. Use
+								<code>https://s3.&lt;region&gt;.backblazeb2.com</code>.
+							</li>
+							<li class="py-1">
+								CORS changes can take a short time to apply. If admin previews still fail,
+								wait a minute and refresh the admin page.
+							</li>
+						</ul>
+					</div>
+				</section><!--//section-->
+
+
+				<!-- ===== Minio ===== -->
+				<section class="docs-section" id="minio">
+					<h2 class="section-heading"><a href="#minio" class="link-primary fw-light no-underline in-doc-link">#</a> Minio</h2>
+					<p>
+						If you have a self-hosted Minio instance, you can switch the driver to Minio in
+						<code>Admin &gt; Settings &gt; Storage &gt; Driver</code>. Then:
+					</p>
+					<ol>
+						<li>Create a new set of keys in Minio and copy them.</li>
+						<li>
+							In <code>Admin &gt; Settings &gt; Storage</code>, fill in
+							<code>Minio Access Key</code> and <code>Minio Secret Key</code>.
+						</li>
+						<li>
+							Create a new bucket and set it in
+							<code>Admin &gt; Settings &gt; Storage &gt; Minio bucket</code>.
+						</li>
+						<li>
+							For <code>Minio Region</code>, specify the region your instance uses.
+						</li>
+						<li>
+							For <code>Minio Endpoint</code>, specify your Minio server endpoint.
+						</li>
+					</ol>
+				</section><!--//section-->
+
+
+				<!-- ===== PushrCDN ===== -->
+				<section class="docs-section" id="pushrcdn">
+					<h2 class="section-heading"><a href="#pushrcdn" class="link-primary fw-light no-underline in-doc-link">#</a> PushrCDN</h2>
+					<p>
+						If you have a
+						<a href="https://www.pushrcdn.com/dashboard/cdn.php" target="_blank">PushrCDN</a>
+						account, you can switch the driver to PushrCDN under
+						<code>Admin &gt; Settings &gt; Storage &gt; Driver</code>. Then:
+					</p>
+					<ol>
+						<li>
+							Go to the
+							<a href="https://www.pushrcdn.com/dashboard/cdn.php" target="_blank">
+								CDN page
+							</a> and create a <code>Push zone</code>.
+						</li>
+						<li>
+							Set a label and for
+							<code>Sonic Storage Type</code>, choose <strong>AWS S3-compatible</strong>.
+						</li>
+						<li>
+							Open <code>Storage setup</code>, then fill in your
+							<code>keys</code>, <code>bucketname</code>, <code>S3 endpoint</code>,
+							and <code>CDN Hostname</code> over the admin panel.
+						</li>
+					</ol>
+				</section><!--//section-->
+
+				<!-- ===== Cloudflare R2 ===== -->
+				<section class="docs-section" id="r2">
+					<h2 class="section-heading">
+						<a href="#r2" class="link-primary fw-light no-underline in-doc-link">#</a> Cloudflare R2
+					</h2>
+					<p>
+						If you’re using <a href="https://dash.cloudflare.com/" target="_blank">Cloudflare R2</a>,
+						you can switch the storage driver to <strong>Cloudflare R2</strong> under
+						<code>Admin &gt; Settings &gt; Storage &gt; Driver</code>. Then configure the following:
+					</p>
+					<ol>
+						<li>
+							Log in to the <a href="https://dash.cloudflare.com/" target="_blank">Cloudflare Dashboard</a> and navigate to the <strong>R2</strong> section.
+						</li>
+						<li>
+							Create a new bucket and note down the <strong>Bucket name</strong> and <strong>Region</strong>.
+						</li>
+						<li>
+							Go to <code>R2 > Access Keys</code> and create a new pair. Save the <strong>Access Key ID</strong> and <strong>Secret Access Key</strong>.
+						</li>
+						<li>
+							Find your <strong>R2 Endpoint</strong> — it's typically in the format:
+							<code>https://&lt;accountid&gt;.r2.cloudflarestorage.com</code>.
+						</li>
+<!--						<li>-->
+<!--							Next up you need to create a custom domain (<code>Bucket Settings > General > Custom domains</code>) for delivery and enter it under <code>R2 Custom Url</code> in the admin.-->
+<!--						</li>-->
+						<li>Next up, in order to enable CDN and public access, you need to setup a <a href="https://developers.cloudflare.com/r2/buckets/public-buckets/#custom-domains" target="_blank"> custom R2 domain</a> and fill it in over the <strong>R2 Custom Url</strong> field.</li>
+					</ol>
+					<p>
+						Once all fields are configured, your storage will be routed through Cloudflare R2.
+					</p>
+
+					<div class="alert alert-info mt-2 mb-0 small">
+						<p class="mb-1">
+							<i class="fa fa-info-circle mr-2"></i>
+							<strong>Notes:</strong>
+						</p>
+						<ul class="mb-0">
+							<li class="py-1">
+								Make sure you add your endpoint/cdn domain to the CORS policy.
+							</li>
+							<li class="py-1">
+								If using CDN & while "Under attack mode", you might need a custom WAF rule like <code>(http.host eq "cdn.domain.com")</code> with <code>Skip</code> action.
+							</li>
+						</ul>
+					</div>
+
+				</section><!--//section-->
+
+
+				<!-- ===== GIF Picker ===== -->
+				<section class="docs-section" id="gif-picker">
+					<h2 class="section-heading">
+						<a href="#gif-picker" class="link-primary fw-light no-underline in-doc-link">#</a> GIF picker
+					</h2>
+					<p>
+						Users can search for a GIF in Messenger, profile messages, story replies, post comments and replies,
+						and reel comments and replies. Each message or comment supports one GIF with optional text.
+						GIFs cannot be combined with uploaded/Vault attachments or paid messages.
+					</p>
+
+					<h3>Enable the picker</h3>
+					<ol>
+						<li>If you are upgrading, complete the <a href="#update">normal update process</a> first.</li>
+						<li>Open <code>Admin &gt; Settings &gt; Media &gt; General &gt; GIF picker</code>.</li>
+						<li>Choose <strong>KLIPY</strong> or <strong>GIPHY</strong> under <code>Active GIF provider</code>, then enter the keys described below.</li>
+						<li>Choose the areas where GIFs are available, turn on <code>Enable GIF picker</code>, and save.</li>
+					</ol>
+					<p>The picker is disabled by default. KLIPY is the default provider; only one provider is used for new searches.</p>
+
+					<h3>Get a KLIPY key</h3>
+					<ol>
+						<li>Sign up or sign in to the <a href="https://partner.klipy.com/api-keys" target="_blank" rel="noopener noreferrer">KLIPY Partner Panel</a>.</li>
+						<li>In <strong>API Keys</strong>, use <strong>Add Platform</strong> to register your website and describe your use of the GIF API, then create a key for the web integration.</li>
+						<li>Copy the key into <code>KLIPY client key</code>. One key serves all enabled GIF areas.</li>
+						<li>Configure content filtering in the Partner Panel and leave provider advertisements disabled; ad results are not supported by this picker.</li>
+					</ol>
+					<p>
+						KLIPY testing keys currently allow 100 API calls per hour. When ready to launch, request production access
+						from the Partner Panel. See the <a href="https://klipy.com/blog/klipy-partner-panel" target="_blank" rel="noopener noreferrer">Partner Panel guide</a>
+						and <a href="https://docs.klipy.com/" target="_blank" rel="noopener noreferrer">KLIPY API documentation</a> for current requirements.
+					</p>
+
+					<h3>Get GIPHY keys</h3>
+					<ol>
+						<li>Sign up or sign in to the <a href="https://developers.giphy.com/dashboard/" target="_blank" rel="noopener noreferrer">GIPHY Developer Dashboard</a> and choose <strong>Create an API Key</strong> for an API integration.</li>
+						<li>GIPHY requires a separate key for each website section. Create a key for each enabled area and enter it in the matching field:</li>
+					</ol>
+					<ul>
+						<li><code>GIPHY Messenger key</code>: Messenger, profile messages, and story replies.</li>
+						<li><code>GIPHY post-comments key</code>: post comments and replies.</li>
+						<li><code>GIPHY reel-comments key</code>: reel comments and replies.</li>
+					</ul>
+					<p>
+						GIPHY beta keys currently allow 100 API calls per hour. Higher usage requires a production application;
+						GIPHY reviews eligibility and discusses pricing. Check its <a href="https://developers.giphy.com/docs/api/" target="_blank" rel="noopener noreferrer">API quickstart</a>
+						for current limits and approval requirements.
+					</p>
+
+					<h3>Switching providers and troubleshooting</h3>
+					<ul>
+						<li>Switching providers automatically preserves saved keys so older GIFs can still display. Select a provider under <code>Active GIF provider</code> to review or edit its keys.</li>
+						<li>Disabling the picker stops new GIF selections; existing GIFs can still display while their provider keys remain valid.</li>
+						<li>If search fails, check the active provider, the key for that area, and the provider's quota. Browser privacy tools or blocked API/CDN requests can also prevent loading.</li>
+						<li>Removed GIFs or unavailable provider access show an unavailable placeholder without deleting the message or comment.</li>
+					</ul>
+					<p>
+						Use your own browser client keys. GIF searches and media load directly from the provider in the user's browser;
+						these keys are visible to browsers and must not be secret server credentials. No local storage or video transcoding setup is required.
+					</p>
+				</section><!--//section-->
+
+				<!-- ===== Video Transcoding ===== -->
+				<section class="docs-section" id="video-transcoding">
+					<h2 class="section-heading">
+						Video Transcoding
+					</h2>
+					<p>
+						Video transcoding is essential for allowing users to upload and play videos in various formats. If no video transcoding service is not available, the platform will restrict uploads to <code>.mp4</code> files only.
+					</p>
+					<p>If no video transcoding service is not available, the platform will restrict uploads to <code>.mp4</code> files only.</p>
+					<p>Video transcoding drivers can be selected at <code>Admin > Settings > Media > Videos > Transcoding driver</code>.</p>
+				</section><!--//section-->
+
+				<!-- ===== FFMpeg Driver ===== -->
+				<section class="docs-section" id="ffmpeg-driver">
+					<h2 class="section-heading">
+						<a href="#ffmpeg-driver" class="link-primary fw-light no-underline in-doc-link">#</a> FFMpeg Driver
+					</h2>
+					<p>
+						FFMpeg is an open-source tool used for processing multimedia content. With FFMpeg installed on your server, users can upload videos in multiple formats, which will then be converted to playable formats.
+					</p>
+					<ol>
+						<li>
+							<strong>Testing FFMpeg Installation</strong>
+							<p>
+								After installing FFMpeg, you can verify the installation using the following commands:
+							</p>
+							<pre><code class="language-bash">ffmpeg -version # To test installation
+which ffmpeg && which ffprobe # To get full executable paths</code></pre>
+
+						</li>
+						<li>
+							<strong>Configuring FFMpeg in Admin</strong>
+							<p>
+								Copy the full paths of the <code>bin/ffmpeg</code> and <code>bin/ffprobe</code> executables and add them in the admin panel under <code>Admin > Settings > Media > Videos</code>, select <code>Transcoding Driver</code> to <code>FFMpeg</code>, then fill in the <code>FFmpeg path</code> and <code>FFProbe Path</code>.
+							</p>
+						</li>
+					</ol>
+					<h3 class="section-subheading">Queue Processing</h3>
+					<p>
+						FFMpeg uses the saved application queue mode from
+						<code>Admin &gt; Settings &gt; Runtime &gt; Queue</code>.
+						Inline mode keeps the old upload-time behavior. Deferred, spawned, and worker
+						modes let encoding continue after the upload request.
+					</p>
+					<ul>
+						<li>The interface shows upload and <strong>Encoding</strong> as separate states.</li>
+						<li>Users cannot publish content while media is still encoding or has failed processing.</li>
+						<li>Failed local FFMpeg jobs can be retried, or the unfinished attachment can be removed.</li>
+						<li>Restart persistent queue workers after changing queue or FFMpeg settings.</li>
+					</ul>
+				</section><!--//section-->
+
+				<!-- ===== Coconut Driver ===== -->
+				<section class="docs-section" id="coconut-driver">
+					<h2 class="section-heading">
+						<a href="#coconut-driver" class="link-primary fw-light no-underline in-doc-link">#</a> Coconut Driver
+					</h2>
+					<p>
+						Coconut is a cloud-based video transcoding solution that provides an alternative to FFMpeg. It enables remote transcoding, making it suitable for platforms that cannot host FFMpeg or require scalable processing.
+					</p>
+					<ol>
+						<li>
+							Register an account on <a href="https://www.coconut.co/" target="_blank" rel="nofollow">Coconut</a>.
+						</li>
+						<li>
+							Navigate to the <a href="https://app.coconut.co/api" target="_blank" rel="nofollow">API section</a> and retrieve your API key.
+						</li>
+						<li>
+							Go to <code>Admin > Settings > Media > Videos</code> and select <code>Coconut</code> for the <code>Transcoding driver</code> and add your API key.
+						</li>
+						<li>
+							Configure the encoding options according to your needs.
+						</li>
+					</ol>
+					<p>
+						Before launching your site, test the video transcoding functionality to ensure everything works as expected. You can preview transcoded videos on the
+						<a href="https://app.coconut.co/jobs" target="_blank" rel="nofollow">Coconut dashboard</a>.
+					</p>
+					<div class="alert small alert-info mt-2">
+						<strong>Note:</strong> Coconut transcoding requires a remote storage provider. Ensure you have set up a provider as described in the <a href="#storage">storage guide</a>.
+					</div>
+					<div class="alert small alert-info mt-2">
+						<strong>Note:</strong> Coconut transcoding requires a WebSockets provider. Ensure WebSockets are configured correctly as per the <a href="#websockets">WebSockets guide</a>.
+					</div>
+					<div class="alert small alert-info mt-2">
+						<strong>Note:</strong> Coconut is processed remotely and does not use the application queue for the actual video encoding.
+					</div>
+				</section><!--//section-->
+
+
+				<!-- ===== AWS S3 + CloudFront ===== -->
+
+				<!--				<header class="docs-header">
+                                    <h1 class="docs-heading">Setting Up Captcha (Anti-Spam)</h1>
+                                </header>-->
+
+
+
+				<!-- ===== Live Streaming ===== -->
+				<section class="docs-section" id="streaming">
+					<h2 class="section-heading">Live Streaming</h2>
+					<p>
+						To enable live streaming features on your platform, go to
+						<code>Admin &gt; Settings &gt; Streams &gt; Streaming driver</code> and choose one of the available drivers.
+					</p>
+					<div class="table-responsive mb-4">
+						<table class="table table-bordered">
+							<thead class="theme-bg-light">
+							<tr>
+								<th scope="col">Provider</th>
+								<!--								<th scope="col">Details</th>-->
+								<th scope="col">Ingestion</th>
+								<th scope="col">Playback</th>
+								<!--								<th scope="col">Max viwers #</th>-->
+								<th scope="col">Restricted content</th>
+								<th scope="col">VODs</th>
+								<th scope="col">Latency</th>
+								<!--								<th scope="col">Compatibility</th>-->
+								<!--								<th scope="col">Vods</th>-->
+							</tr>
+							</thead>
+							<tbody>
+							<tr>
+								<td><a href="#streaming-pushr">PushrCDN</a></td>
+								<td><span class="">RTMP (OBS)</span> </td>
+								<td><span class="">HLS stream</span> </td>
+								<td><span class="text-success"><i class="fa fa-check"></i></span> </td>
+								<td><span class="text-success"><i class="fa fa-check"></i></span> </td>
+								<td><span class="">10-15s</span> </td>
+								<!--								<td>Excellent</td>-->
+							</tr>
+							<tr>
+								<td><a href="#streaming-livekit">Livekit</a></td>
+								<td><span class="">WebRTC (Browser)</span> </td>
+								<td><span class="">WebRTC</span> </td>
+								<!--								<td><span class="text-success"><i class="fa fa-check"></i></span> </td>-->
+								<td><span class="text-danger"><i class="fa fa-times"></i></span> </td>
+								<td><span class="text-danger"><i class="fa fa-times"></i></span> </td>
+								<td><span class="">0.5s</span> </td>
+								<!--								<td>Modern browsers</td>-->
+							</tr>
+							</tbody>
+						</table>
+						<p>
+							Each driver requires different configuration settings. Choose your preferred provider and follow the instructions below to complete setup.
+						</p>
+				</section><!--//section-->
+
+				<!-- ===== PushrCDN ===== -->
+				<section class="docs-section" id="streaming-pushr">
+					<h2 class="section-heading">
+						<a href="#streaming-pushr" class="link-primary fw-light no-underline in-doc-link">#</a> PushrCDN
+					</h2>
+					<p>
+						<a href="https://www.pushrcdn.com/signup" target="_blank">PushrCDN</a> provides a simple way to integrate CDN-powered streaming with your platform.
+						Begin by creating and verifying your account.
+					</p>
+
+					<h3 class="section-subheading">Account Verification</h3>
+					<ol>
+						<li>Fill in your <a href="https://www.pushrcdn.com/dashboard/account.php" target="_blank">personal information</a>.</li>
+						<li>Complete your <a href="https://www.pushrcdn.com/dashboard/payments.php" target="_blank">payment details</a>.</li>
+						<li>Under <code>Media Platform &gt; Go Live</code>, submit the required verification documents.</li>
+					</ol>
+
+					<h3 class="section-subheading">Configuration Steps</h3>
+					<ol>
+						<li>
+							Go to <a href="https://www.pushrcdn.com/dashboard/cdn.php" target="_blank">CDN > Push Zones</a> and create a new push zone.
+						</li>
+						<li>
+							Copy the Push Zone ID into
+							<code>Admin &gt; Settings &gt; Streaming &gt; Zone ID</code>.
+						</li>
+						<li>
+							Copy your API key from the <a href="https://www.pushrcdn.com/dashboard/account.php" target="_blank">Personal Information</a> page and enter it in
+							<code>Admin &gt; Settings &gt; Streaming &gt; API key</code>.
+						</li>
+						<li>
+							Set the desired encoder location (<code>eu</code>, <code>us</code>, or <code>sg</code>) in
+							<code>Admin &gt; Settings &gt; Streaming &gt; Encoder region</code>.
+						</li>
+					</ol>
+
+					<p>
+						After completing these steps, your platform will support live streaming. You can also configure additional options like VODs, encoders, and bitrates from the admin panel.
+					</p>
+				</section><!--//section-->
+
+				<!-- ===== LiveKit ===== -->
+				<!-- ===== LiveKit ===== -->
+				<section class="docs-section" id="streaming-livekit">
+					<h2 class="section-heading">
+						<a href="#streaming-livekit" class="link-primary fw-light no-underline in-doc-link">#</a> LiveKit
+					</h2>
+					<p>
+						<a href="https://livekit.io/" target="_blank">LiveKit</a> is an open-source solution for real-time video and audio streaming.
+						To enable it, choose <strong>LiveKit</strong> under
+						<code>Admin &gt; Settings &gt; Streams &gt; Streaming driver</code> and fill in the following:
+					</p>
+
+					<ol>
+						<li>
+							<strong>API key</strong> – Found under <a href="https://cloud.livekit.io/projects" target="_blank">Cloud Console &gt; Project &gt; API Keys</a>.
+						</li>
+						<li>
+							<strong>API secret</strong> – Also in <code>API Keys</code>, next to your public key.
+						</li>
+						<li>
+							<strong>WS URL</strong> – Available in the project overview, usually starts with <code>wss://</code>.
+						</li>
+					</ol>
+
+					<p>
+						Once configured, your platform will use LiveKit for real-time streaming. You can manage rooms, participants, and other features from the
+						<a href="https://cloud.livekit.io/" target="_blank">LiveKit Console</a>.
+					</p>
+				</section><!--//section-->
+
+
+
+				<!-- ===== Overview ===== -->
+				<section class="docs-section" id="captcha">
+					<h2 class="section-heading">Captcha</h2>
+					<p>
+						To protect your public forms (e.g., registration, contact, etc.) from spam, you can choose
+						one under
+						<code>Admin &gt; Settings &gt; Security &gt; Captcha</code>.
+					</p>
+					<p>
+						Each driver typically requires a <em>site key</em> and a <em>secret key</em>. Once these are
+						added, your chosen captcha will be enforced on the designated public forms.
+					</p>
+				</section><!--//section-->
+
+				<!-- ===== Google reCAPTCHA ===== -->
+				<section class="docs-section" id="recaptcha">
+					<h2 class="section-heading"><a href="#recaptcha" class="link-primary fw-light no-underline in-doc-link">#</a> Google reCAPTCHA</h2>
+					<p>
+						Use a Google reCAPTCHA Enterprise web key with challenges enabled. The app needs only two values:
+						<em>Site Key</em> and <em>Secret Key</em>.
+					</p>
+					<ul>
+						<li>
+							In Google Cloud, search for and open <strong>reCAPTCHA Enterprise</strong>.
+							Do not open <strong>reCAPTCHA Enterprise API</strong>.
+						</li>
+						<li>
+							Select or create a project, then create a reCAPTCHA <strong>Web</strong> key.
+						</li>
+						<li>
+							Add your domain names as plain hostnames, such as <code>example.com</code>.
+						</li>
+						<li>
+							Enable <strong>challenges</strong> mode for the key.
+						</li>
+						<li>
+							Copy the <em>Site Key</em> and <em>Secret Key</em> into
+							<code>Admin &gt; Settings &gt; Security &gt; Captcha</code>, then select
+							<strong>Google reCAPTCHA</strong> as the driver.
+						</li>
+						<li>
+							Save the settings, then test a public form in a private browser window.
+						</li>
+					</ul>
+					<p>
+						Do not include <code>https://</code>, paths, or trailing slashes in domain names.
+						Do not use an API key or score-only key with this driver.
+					</p>
+					<p>
+						If Google shows an <strong>Edit API key</strong> page with API restrictions or
+						<strong>reCAPTCHA Enterprise API</strong>, that is the wrong place for this app.
+						Using it will show <code>ERROR for site owner: Invalid key type</code> on the form.
+					</p>
+				</section><!--//section-->
+
+				<!-- ===== Cloudflare Turnstile ===== -->
+				<section class="docs-section" id="turnstile">
+					<h2 class="section-heading"><a href="#turnstile" class="link-primary fw-light no-underline in-doc-link">#</a> Cloudflare Turnstile</h2>
+					<p>
+						Cloudflare Turnstile is a user-friendly, privacy-focused captcha alternative.
+					</p>
+					<ul>
+						<li>
+							Log into
+							<a href="https://dash.cloudflare.com/" target="_blank" rel="noopener">
+								Cloudflare Dashboard
+							</a> and create or open your project.
+						</li>
+						<li>
+							Go to the Turnstile section to create a new site, then copy the
+							<strong>Site Key</strong> and <strong>Secret Key</strong>.
+						</li>
+						<li>
+							In <code>Admin &gt; Settings &gt; Security &gt; Captcha</code>,
+							select <strong>Turnstile</strong> as the <strong>Captcha Driver</strong>
+							and paste your keys.
+						</li>
+					</ul>
+				</section><!--//section-->
+
+				<!-- ===== hCaptcha ===== -->
+				<section class="docs-section" id="hcaptcha">
+					<h2 class="section-heading"><a href="#hcaptcha" class="link-primary fw-light no-underline in-doc-link">#</a> hCaptcha</h2>
+					<p>
+						hCaptcha is another popular captcha solution focused on privacy and security.
+						To set it up:
+					</p>
+					<ul>
+						<li>
+							Go to
+							<a href="https://www.hcaptcha.com/" target="_blank" rel="noopener">
+								hCaptcha’s official site
+							</a> or
+							<a href="https://dashboard.hcaptcha.com/" target="_blank" rel="noopener">
+								dashboard
+							</a> and create your account.
+						</li>
+						<li>
+							Once your project is created, copy the <strong>Site Key</strong>
+							and <strong>Secret Key</strong>.
+						</li>
+						<li>
+							In <code>Admin &gt; Settings &gt; Security &gt; Captcha</code>,
+							select <strong>hCaptcha</strong> as the <strong>Captcha Driver</strong>.
+						</li>
+						<li>
+							Paste your hCaptcha <em>Site Key</em> and <em>Secret Key</em> into the respective fields.
+						</li>
+					</ul>
+				</section><!--//section-->
+
+
+				<!-- ===== GEO-Blocking ===== -->
+				<section class="docs-section" id="geo-blocking">
+					<h2 class="section-heading">
+						GEO-Blocking
+					</h2>
+					<p>
+						The GEO-Blocking feature allows users to restrict access to their profiles based on geographical locations.
+						This feature can be managed globally from the admin panel.
+					</p>
+
+					<!-- ===== Enabling GEO-Blocking ===== -->
+					<h3 class="section-subheading">Enabling GEO-Blocking</h3>
+					<p>
+						To enable GEO-Blocking:
+					</p>
+					<ol>
+						<li>
+							Go to <code>Admin > Settings > Security</code>.
+						</li>
+						<li>
+							Enable the <code>Allow users to be able to geoblock their profiles</code> switch.
+						</li>
+					</ol>
+
+					<!-- ===== IP Geolocation API Key ===== -->
+					<h3 class="section-subheading">IP Geolocation API Key</h3>
+					<p>
+						For GEO-Blocking to work, you must set up an IP geolocation API key. Follow these steps:
+					</p>
+					<ol>
+						<li>
+							Register an account on <a href="https://app.abstractapi.com/api/ip-geolocation/tester" target="_blank">Abstract API</a>.
+						</li>
+						<li>
+							Generate your API key from the <a href="https://app.abstractapi.com/api/ip-geolocation/tester" target="_blank">IP Geolocation API</a> section.
+						</li>
+						<li>
+							Add the API key to <code>Admin > Settings > Security > IP Geolocation API Key</code>.
+						</li>
+					</ol>
+
+					<!-- ===== Notes/Recommendations ===== -->
+					<div class="alert alert-info mt-2 small">
+						<p class="mb-1">
+							<i class="fa fa-info-circle mr-2"></i>
+							<strong>Notes:</strong>
+						</p>
+						<ul class="mb-0">
+							<li class="py-1">
+								Ensure the Abstract API plan you choose supports the volume of geolocation requests your platform may generate.
+							</li>
+							<li class="py-1">
+								This feature is applied at the user level, meaning users can individually set which regions to block access from.
+							</li>
+						</ul>
+					</div><!--//alert-->
+				</section><!--//section-->
+
+
+				<!-- ===== Overview ===== -->
+				<section class="docs-section" id="social-login">
+					<h2 class="section-heading">Social logins</h2>
+					<p>
+						Though each social login provider’s interface may differ, the general steps to enable
+						social logins are:
+					</p>
+					<ul>
+						<li>Obtain an approved app on the social login provider.</li>
+						<li>Copy your <code>Client ID</code> and <code>Client Secret</code> keys.</li>
+						<li>
+							Add these keys to <code>Admin &gt; Settings &gt; Social media</code> in your admin panel.
+						</li>
+						<li>
+							In <code>Admin &gt; Settings &gt; Social media</code>, copy the
+							<code>Callback URL</code> for each provider.
+						</li>
+						<li>
+							Paste this <code>Callback URL</code> into the provider’s settings (e.g.,
+							“Authorized redirect URIs” or “Callback URLs” field).
+						</li>
+					</ul>
+				</section><!--//section-->
+
+				<!-- ===== Twitter ===== -->
+				<section class="docs-section" id="twitter-login">
+					<h2 class="section-heading"><a href="#twitter-login" class="link-primary fw-light no-underline in-doc-link">#</a> Twitter / X</h2>
+					<ul>
+						<li>
+							Go to
+							<a href="https://developer.twitter.com/" target="_blank" rel="noopener">
+								https://developer.twitter.com
+							</a> and create a new app.
+						</li>
+						<li>
+							Get elevated access to the Twitter API via
+							<a href="https://developer.twitter.com/en/portal/petition/essential/basic-info"
+							   target="_blank" rel="noopener">
+								this link
+							</a>.
+						</li>
+						<li>
+							Choose your Application Environment (dev or prod), name your app, and you’ll
+							receive an <code>API Key</code> and <code>API Key secret</code>.
+							Add them to <code>Admin &gt; Settings &gt; Social media</code>.
+						</li>
+						<li>
+							Once created, go to app settings &gt; “User authentication settings” &gt; Setup.
+						</li>
+						<li>
+							For “App permissions,” select “Read,” and also enable “Request email address
+							from users,” if desired.
+						</li>
+						<li>
+							Copy the <code>Callback URL</code> from your admin panel and add it to the
+							“Callback URLs” field in your Twitter app’s settings.
+						</li>
+					</ul>
+				</section><!--//section-->
+
+				<!-- ===== Google ===== -->
+				<section class="docs-section" id="google-login">
+					<h2 class="section-heading"><a href="#google-login" class="link-primary fw-light no-underline in-doc-link">#</a> Google</h2>
+					<ul>
+						<li>
+							Create a new project at
+							<a href="https://console.developers.google.com/projectcreate" target="_blank"
+							   rel="noopener">
+								https://console.developers.google.com/projectcreate
+							</a>.
+						</li>
+						<li>
+							Generate credentials at
+							<a href="https://console.developers.google.com/apis/credentials" target="_blank"
+							   rel="noopener">
+								https://console.developers.google.com/apis/credentials
+							</a>.
+						</li>
+						<li>
+							Choose “OAuth client ID &gt; Consent &gt; Web application.”
+						</li>
+						<li>
+							Copy your <code>Client ID</code> and <code>Client Secret</code>, then add them
+							to <code>Admin &gt; Settings &gt; Social media</code>.
+						</li>
+						<li>
+							Copy the <code>Callback URL</code> from your admin panel and add it to your
+							Google “Authorized redirect URIs.”
+						</li>
+					</ul>
+				</section><!--//section-->
+
+				<!-- ===== Facebook ===== -->
+				<section class="docs-section" id="facebook-login">
+					<h2 class="section-heading"><a href="#facebook-login" class="link-primary fw-light no-underline in-doc-link">#</a> Facebook</h2>
+					<ul>
+						<li>
+							Visit
+							<a href="https://developers.facebook.com/apps" target="_blank" rel="noopener">
+								https://developers.facebook.com/apps
+							</a> and create a new app (Consumer). Fill in any required details.
+						</li>
+						<li>
+							Go to <code>App settings &gt; Basic</code>, copy the
+							<code>App ID</code> &amp; <code>App secret</code>, and add them to
+							<code>Admin &gt; Settings &gt; Social media</code>.
+						</li>
+						<li>
+							Navigate to <code>App &gt; Facebook Login &gt; Settings</code>.
+						</li>
+						<li>
+							Copy the admin <code>Callback URL</code> and add it under
+							<code>Valid OAuth Redirect URIs</code> in your Facebook app settings.
+						</li>
+					</ul>
+				</section><!--//section-->
+
+				<section class="docs-section" id="ai">
+					<span id="openai"></span>
+					<h2 class="section-heading"><a href="#ai" class="link-primary fw-light no-underline in-doc-link">#</a> AI</h2>
+					<p>
+						The AI features let users generate text suggestions for posts, bios, stories and streams,
+						profile avatars and covers, and images or videos for supported creation screens.
+					</p>
+					<p>
+						<strong>Important</strong>: Most hosted AI APIs are usage-based, meaning costs can accrue
+						if you or your users make many requests. Monitor usage in the provider dashboard and set
+						billing limits where your provider supports them.
+					</p>
+
+					<h3 class="section-subheading">General Setup</h3>
+					<ol>
+						<li>
+							Go to
+							<code>Admin &gt; Settings &gt; AI</code>.
+						</li>
+						<li>
+							In the <strong>General</strong> tab, enable <strong>AI text generation</strong>,
+							<strong>AI image generation</strong>, or both.
+						</li>
+						<li>
+							In the <strong>Text</strong> tab, choose the text provider and model used for text suggestions.
+							You can also adjust the default max tokens and temperature.
+						</li>
+						<li>
+							In the <strong>Images</strong> tab, choose the image provider and model used for avatars and covers.
+						</li>
+						<li>
+							In the <strong>Providers</strong> tab, add the API key or base URL required by your selected providers,
+							then save the settings.
+						</li>
+					</ol>
+
+					<h3 class="section-subheading">Image and video generation</h3>
+					<ol>
+						<li>Create an API key in the <a href="https://console.x.ai/" target="_blank" rel="noopener noreferrer">xAI Console</a> under <strong>API keys</strong>, and make sure your account has credits.</li>
+						<li>Save it under <code>Admin &gt; Settings &gt; AI &gt; Providers &gt; xAI API key</code>.</li>
+						<li>Open the <strong>Media generation</strong> tab, turn on <strong>Enable media generation</strong>, and choose images, videos, and the areas where generation is available.</li>
+						<li>Choose the image and video models. Defaults are <strong>Grok Imagine Image 2.0</strong> and <strong>Grok Imagine Video 1.5 Lite</strong>.</li>
+						<li>Set the daily limits and save. Defaults are <strong>10 images</strong> and <strong>1 video</strong> per user per day, with one active request at a time.</li>
+					</ol>
+					<p>
+						Keep the <a href="#crons">scheduler cron</a> running every minute. A queue worker is optional;
+						the scheduler also processes generation when using inline mode.
+					</p>
+					<p>
+						For this release, generation is available to ID-verified users with a verified email and date of birth.
+						They can enter a prompt and optionally choose or upload their own reference image, which is sent to xAI.
+						Completed results stay saved in the Media Vault. <strong>Use media</strong> adds a result to the current composer;
+						it does not publish or send it. Avatar and cover generation remains configured separately under <strong>Images</strong>.
+					</p>
+
+					<h3 class="section-subheading">Supported Drivers</h3>
+					<div class="table-responsive mb-4">
+						<table class="table table-bordered">
+							<thead class="theme-bg-light">
+							<tr>
+								<th scope="col">Driver</th>
+								<th scope="col">Text</th>
+								<th scope="col">Images</th>
+								<th scope="col">Quick setup</th>
+							</tr>
+							</thead>
+							<tbody>
+							<tr>
+								<td>OpenAI</td>
+								<td><span class="text-success"><i class="fa fa-check"></i></span></td>
+								<td><span class="text-success"><i class="fa fa-check"></i></span></td>
+								<td>Create an API key in the OpenAI dashboard, add it under <code>OpenAI API key</code>, and leave the base URL as <code>https://api.openai.com/v1</code> unless you use a compatible gateway.</td>
+							</tr>
+							<tr>
+								<td>Ollama</td>
+								<td><span class="text-success"><i class="fa fa-check"></i></span></td>
+								<td><span class="text-danger"><i class="fa fa-times"></i></span></td>
+								<td>Install and run Ollama on a server reachable by the app, pull the model you want to use, then set <code>Ollama base URL</code>, for example <code>http://127.0.0.1:11434</code>.</td>
+							</tr>
+							<tr>
+								<td>Anthropic</td>
+								<td><span class="text-success"><i class="fa fa-check"></i></span></td>
+								<td><span class="text-danger"><i class="fa fa-times"></i></span></td>
+								<td>Create an Anthropic API key, add it under <code>Anthropic API key</code>, and keep the default base URL <code>https://api.anthropic.com</code>.</td>
+							</tr>
+							<tr>
+								<td>DeepSeek</td>
+								<td><span class="text-success"><i class="fa fa-check"></i></span></td>
+								<td><span class="text-danger"><i class="fa fa-times"></i></span></td>
+								<td>Create a DeepSeek API key, add it under <code>DeepSeek API key</code>, and keep the default base URL <code>https://api.deepseek.com</code>.</td>
+							</tr>
+							<tr>
+								<td>Google (Gemini)</td>
+								<td><span class="text-success"><i class="fa fa-check"></i></span></td>
+								<td><span class="text-success"><i class="fa fa-check"></i></span></td>
+								<td>Create a Google AI Studio API key, add it under <code>Google API key</code>, and keep the default base URL <code>https://generativelanguage.googleapis.com</code>.</td>
+							</tr>
+							<tr>
+								<td>xAI</td>
+								<td><span class="text-success"><i class="fa fa-check"></i></span></td>
+								<td><span class="text-success"><i class="fa fa-check"></i></span></td>
+								<td>Create an xAI API key, add it under <code>xAI API key</code>, and keep the default base URL <code>https://api.x.ai/v1</code>.</td>
+							</tr>
+							</tbody>
+						</table>
+					</div>
+
+					<p>
+						Once configured, users can generate text suggestions from the supported creation screens.
+						If image generation is enabled, users can also generate profile avatars and covers from profile settings.
+						If you see errors, confirm the selected provider has valid credentials, the chosen model is available,
+						and the account has enough credits or quota.
+					</p>
+				</section><!--//section-->
+
+				<section class="docs-section" id="spotify">
+					<h2 class="section-heading">
+						<a href="#spotify" class="link-primary fw-light no-underline in-doc-link">#</a>
+						Spotify Integration
+					</h2>
+
+					<p>
+						The Spotify integration allows users to connect their Spotify account
+						and display their <strong>Top Artists</strong> and a personal <strong>Anthem</strong>
+						on their profile page. This enhances profiles with dynamic music-based personalization.
+					</p>
+
+					<p>
+						The platform retrieves data directly from Spotify using their official Web API.
+						Users authenticate securely via OAuth and can disconnect at any time.
+					</p>
+
+					<p>
+						To configure Spotify integration in this platform:
+					</p>
+
+					<ol>
+						<li>
+							Go to <code>Admin &gt; Settings &gt; Users &gt; Spotify</code>
+							and enable the <strong>Spotify integration</strong> toggle.
+						</li>
+
+						<li>
+							Visit the Spotify Developer Dashboard:
+							<a href="https://developer.spotify.com/dashboard" target="_blank" rel="noopener">
+								Spotify developer dashboard
+							</a>
+							and create a new application.
+						</li>
+
+						<li>
+							In your Spotify app settings, add the
+							<strong>Redirect URI</strong> you find the admin
+						</li>
+
+						<li>
+							Copy your <strong>Client ID</strong> and <strong>Client Secret</strong>
+							from the Spotify dashboard and paste them into
+							<code>Admin &gt; Settings &gt; Users &gt; Spotify</code>.
+						</li>
+
+						<li>
+							(Optional) Configure:
+							<ul>
+								<li>Maximum number of top artists displayed</li>
+								<li>Time ranges used for top artists (short / medium / long term)</li>
+							</ul>
+						</li>
+					</ol>
+
+					<p>
+						Once configured, users can connect their Spotify account from their
+						profile settings.
+					</p>
+
+				</section><!--//section-->
+
+				<!-- ===== Referrals ===== -->
+				<section class="docs-section" id="referrals">
+					<h2 class="section-heading">
+						<a href="#referrals" class="link-primary fw-light no-underline in-doc-link">#</a> Referrals
+					</h2>
+					<p>
+						Users share a referral link. When someone signs up through it, the referrer earns a commission on that
+						person's eligible payments, added to the referrer's wallet. The site pays the commission: buyers pay the
+						normal price and creators keep their normal earnings.
+					</p>
+
+					<!-- ===== How Referrals Work ===== -->
+					<h3 class="section-subheading">How referrals work</h3>
+					<ol>
+						<li>Each user finds their link, and the people they referred, under <code>Settings &gt; Referrals</code>.</li>
+						<li>A visitor who opens the link is remembered for 7 days. If they create an account in that time, they are linked to the referrer.</li>
+						<li>Each eligible payment then credits the referrer with the fee percentage of the payment amount, after website taxes. Commissions also appear under <code>Settings &gt; Payments</code> as <strong>Referral commission</strong> entries, marked <strong>Reversed</strong> if taken back.</li>
+					</ol>
+					<p>
+						Eligible payments: subscriptions and renewals, tips, post and message unlocks, and stream access.
+						Wallet deposits, withdrawals, free access, and payments to yourself never earn commissions.
+					</p>
+
+					<!-- ===== Commission model ===== -->
+					<h3 class="section-subheading">Commission model</h3>
+					<ul>
+						<li><strong>Referred-user earnings</strong> (default): commissions on what the referred user earns as a creator. Best for recruiting creators.</li>
+						<li><strong>Referred-user spending</strong>: commissions on what the referred user spends. Best for recruiting fans.</li>
+					</ul>
+					<p>Only one model is active at a time. Switching applies to new payments; existing referrals keep their duration and fee limit.</p>
+
+					<!-- ===== Configuring Referrals ===== -->
+					<h3 class="section-subheading">Settings</h3>
+					<p>Configure referrals in <code>Admin &gt; Settings &gt; Payments &gt; Referrals</code>:</p>
+					<ul>
+						<li><code>Enable referral system</code>: turns referrals on. Signups made while it is off are not linked to a referrer.</li>
+						<li><code>Referral commission model</code>: earnings or spending, as described above.</li>
+						<li><code>Disable for non-verified users</code>: only ID-verified users can open their Referrals page. Links already shared keep earning.</li>
+						<li><code>Auto-follow the referrer</code>: new accounts automatically follow the user who referred them.</li>
+						<li><code>Default referral page</code>: where the link points (profile, register page, or homepage).</li>
+						<li><code>Referral duration</code>: how many months after signup the referred user's payments earn commissions. <code>0</code> = no limit.</li>
+						<li><code>Fee percentage</code>: the commission rate. <code>0</code> stops commissions.</li>
+						<li><code>Fee limit</code>: the most a referrer can earn from one referred user, across both models. <code>0</code> = no limit. The last commission is reduced to fit the remaining limit.</li>
+					</ul>
+
+					<!-- ===== Refunds and changes ===== -->
+					<h3 class="section-subheading">Refunds and changes</h3>
+					<ul>
+						<li>The commission is fixed when the payment completes. Changing settings later never changes or adds commissions for past payments.</li>
+						<li>A full refund or chargeback takes the commission back once, even if it was already spent; the referrer's wallet can go negative until future earnings cover it. Partial refunds keep the commission.</li>
+						<li>Payments added manually under <code>Admin &gt; Transactions</code> also earn commissions. Changing one to <strong>Refunded</strong> takes the commission back.</li>
+						<li>Deleting a referrer's account writes off any negative balance. Commission records stay under <code>Admin &gt; Referrals</code>.</li>
+					</ul>
+
+					<!-- ===== Upgrade notes ===== -->
+					<div class="alert alert-info mt-2 small">
+						<p class="mb-1">
+							<i class="fa fa-info-circle mr-2"></i>
+							<strong>Upgrading from an earlier version:</strong>
+						</p>
+						<ul class="mb-0">
+							<li class="py-1">
+								A <code>Fee limit</code> of <code>0</code> used to block commissions; it now means no limit.
+								To stop commissions, turn off the referral system or set <code>Fee percentage</code> to <code>0</code>.
+							</li>
+							<li class="py-1">
+								Past payments are not paid out retroactively, and commissions paid before the update are not taken back on refunds.
+							</li>
+						</ul>
+					</div><!--//alert-->
+				</section><!--//section-->
+
+
+				<!-- ===== Conversion Tracking ===== -->
+				<section class="docs-section" id="conversion-tracking">
+					<h2 class="section-heading">
+						<a href="#conversion-tracking" class="link-primary fw-light no-underline in-doc-link">#</a> Conversion Tracking
+					</h2>
+					<p>
+						Conversion tracking reports completed purchases to your marketing provider so you can measure which ads
+						generate sales. Unlike <a href="#referrals">referrals</a>, it does not award commissions or change referral rewards.
+						The site administrator configures one integration; creators do not connect their own advertising accounts.
+					</p>
+
+					<h3 class="section-subheading">How It Works</h3>
+					<ol>
+						<li>Your ad sends visitors to your homepage or a creator's profile. For click-based tracking, your provider adds a unique click ID to the landing URL, such as <code>https://your-site.com/creator?click_id=abc123</code>.</li>
+						<li>After the visitor accepts marketing cookies, the platform remembers the tracking information for the configured attribution window. No separate incoming notification from the advertising platform is needed.</li>
+						<li>The visitor completes a purchase. The platform checks that payment succeeded and that the purchase matches your tracking rules.</li>
+						<li>The platform reports the qualifying purchase through your chosen delivery method. Your provider uses its tracking identifiers to match the purchase to the campaign.</li>
+					</ol>
+					<p>
+						For example, a visitor clicks an ad and buys a $20 subscription. The provider can credit that campaign with
+						a $20 purchase, without creating a referral commission.
+					</p>
+
+					<h3 class="section-subheading">Choosing a Delivery Method</h3>
+					<ul>
+						<li><strong>Browser pixel / tag:</strong> runs your configured conversion code in the buyer's browser after a qualifying purchase. The buyer must return to the site, signed in and verified, in the same consented browser. Ad blockers, closing the page, or connection problems can prevent delivery.</li>
+						<li><strong>Server-to-server postback:</strong> sends the purchase details and captured click ID directly from the server to your provider's HTTPS URL. It runs in the background with retries and does not require the buyer to return after payment. Earlier marketing consent and a captured click ID are still required.</li>
+					</ul>
+					<p>
+						Ask your provider for its conversion HTML or HTTPS GET postback URL and any required click-ID parameter.
+						This is not an automatic connection to every advertising platform: providers requiring a custom API,
+						signed POST requests, or authorization headers need a separate integration.
+					</p>
+
+					<h3 class="section-subheading">Configuration</h3>
+					<ol>
+						<li>Complete the normal application update and database migrations before enabling this feature.</li>
+						<li>Sign in as the root administrator and open <code>Admin &gt; Settings &gt; Payments &gt; Conversion tracking</code>.</li>
+						<li>Enable the cookie banner in <code>Compliance Settings</code>. Visitors must accept the separate <strong>Marketing cookies</strong> category before checkout; analytics consent alone is not enough. Disabling the banner also prevents conversion tracking.</li>
+						<li>Enable <strong>purchase conversion tracking</strong> and leave <strong>Dry-run mode</strong> on for the first test. Dry-run records eligible events locally without contacting your provider or running tracking code.</li>
+						<li>Choose the delivery method and purchase rules below, then enter your provider's tracking code or postback URL.</li>
+						<li>Set the <strong>Click-ID query parameter</strong> to the name used in your campaign links, such as <code>click_id</code>. It is separate from the referral system's <code>ref</code> parameter.</li>
+						<li>Choose the <strong>Attribution window</strong>: how long a consented click can be linked to a purchase, from 1 to 90 days (30 by default).</li>
+					</ol>
+					<p>
+						Keep the application's <a href="#crons">normal cron schedule</a> running. It processes postbacks every minute
+						while tracking is enabled; no separate queue worker is required. When tracking is disabled, only daily
+						cleanup runs to clear expired click IDs and skip unsent deliveries.
+					</p>
+					<p>
+						Disabled sites do not load tracking scripts or send conversion events. Completed purchases retain one
+						small history update so first-purchase rules remain accurate if you enable tracking later.
+					</p>
+
+					<h3 class="section-subheading">Which Purchases Count?</h3>
+					<ul>
+						<li><strong>Purchase types to track:</strong> subscriptions, paid posts, paid messages, livestream access, and optional tips (including chat tips). Wallet deposits, withdrawals, free access, signups, and manually added transactions are excluded.</li>
+						<li><strong>Count a conversion for:</strong> the first qualifying purchase on the site, the first from each creator, or every qualifying purchase. Only your selected purchase types count toward these rules, including earlier purchases made before tracking was enabled or without marketing consent.</li>
+						<li><strong>Creator scope:</strong> choose whose sales to report: all creators or selected creators receiving payments. This does not select buyers or referrers. The site-wide first-purchase rule still considers qualifying purchases from all creators.</li>
+						<li><strong>Include recurring renewals:</strong> optionally report subscription renewals when subscriptions and every qualifying purchase are selected. Off by default.</li>
+					</ul>
+					<p>
+						New installations select subscriptions, paid posts, paid messages, and livestream access by default.
+						Existing subscription-only tracking configurations remain subscription-only until you select additional types.
+						Changing settings does not send historical purchases.
+					</p>
+
+					<h3 class="section-subheading">Browser Pixel / Tag Setup</h3>
+					<p>
+						Paste trusted conversion HTML containing <code>&lt;script&gt;</code> and/or <code>&lt;img&gt;</code> tags into
+						<strong>Browser conversion HTML</strong>, not bare JavaScript or PHP. Your provider's code must be configured
+						to send the purchase event; pasting a general page-view pixel alone is not enough.
+					</p>
+					<p>
+						For your developer or tag-manager setup, purchase details are available in <code>window.purchaseConversion</code>:
+						<code>event_id</code>, <code>transaction_id</code>, <code>value</code>, <code>currency</code>,
+						<code>event_name</code> (purchase), <code>purchase_type</code>, and <code>is_recurring</code>.
+						Alternatively, leave the HTML blank if your integration listens for the <code>purchase-completed</code>
+						browser event, which contains the same details. A tag manager is not connected automatically.
+						Use one reporting path so the same purchase is not counted twice.
+					</p>
+					<p>
+						If upgrading from subscription-only tracking, update your code to use these generic purchase fields or event
+						before enabling other purchase types. The older <code>subscription-purchased</code> event only covers subscriptions.
+					</p>
+
+					<h3 class="section-subheading">Server-to-Server Postback Setup</h3>
+					<p>
+						Paste your provider's URL into <strong>Postback URL template</strong>, using its required parameter names.
+						The following is an illustration, not a working provider endpoint:
+					</p>
+					<pre><code>https://tracking.example.com/convert?click={click_id}&amp;event={event_id}&amp;transaction={transaction_id}&amp;value={value}&amp;currency={currency}</code></pre>
+					<ul>
+						<li><code>{click_id}</code> is required. Purchases without a captured click ID are not sent by postback.</li>
+						<li>Optional placeholders: <code>{event_id}</code>, <code>{transaction_id}</code>, <code>{value}</code>, <code>{currency}</code>, <code>{purchase_type}</code>, and <code>{is_recurring}</code> (1 or 0).</li>
+						<li>Use placeholders only in query parameter values. The endpoint must use public HTTPS on port 443, without redirects.</li>
+						<li>Map <code>{event_id}</code> to your provider's deduplication field where supported. Temporary failures can trigger retries, so the provider must recognize repeated events to avoid double-counting.</li>
+					</ul>
+
+					<h3 class="section-subheading">Testing and Going Live</h3>
+					<ol>
+						<li>With tracking enabled and dry-run on, visit a test campaign link, accept marketing cookies, and complete a qualifying test purchase. Dry-run does not make the payment itself free or simulated; use your normal payment-testing setup.</li>
+						<li>Check <code>Admin &gt; Finances &gt; Conversion tracking</code> (or <strong>View all deliveries</strong> in the settings tab) for the recorded event. If it is missing, check consent, the purchase rules, creator scope, and (for postbacks) the incoming click ID.</li>
+						<li>Turn dry-run off for an end-to-end test with your provider. Make a new qualifying purchase: dry-run records are never resent. If testing a first-purchase rule, use a new eligible buyer; the earlier test purchase already counts.</li>
+						<li>For browser tracking, return to the site in the same signed-in browser. For postbacks, allow the scheduled task to run. Confirm the conversion, value, and currency in your provider's dashboard before using production traffic.</li>
+					</ol>
+					<div class="alert alert-info mt-2 small">
+						<p class="mb-1"><i class="fa fa-info-circle mr-2"></i> <strong>Important limitations:</strong></p>
+						<ul class="mb-0">
+							<li class="py-1">The delivery log shows what the site sent, not what the provider accepted. Browser dispatch or a successful postback response does not prove that the provider credited the conversion; confirm it in the provider's dashboard.</li>
+							<li class="py-1">Marketing consent is required for both methods. Consent given after checkout does not attach tracking to that purchase. Withdrawing consent stops unsent events, but cannot recall data already delivered. Describe your chosen provider in your site's privacy information.</li>
+							<li class="py-1">First qualifying purchase is based on the selected purchase types, not necessarily the buyer's first-ever payment. Refunded prior purchases still count toward first-purchase rules.</li>
+							<li class="py-1">Refunds and cancellations are not reported as reversal events. There is no historical backfill, multiple-provider setup, or creator-managed tracking account in this version.</li>
+						</ul>
+					</div><!--//alert-->
+				</section><!--//section-->
+
+				<section class="docs-section" id="ageverif">
+					<h2 class="section-heading">
+						<a href="#ageverif" class="link-primary fw-light no-underline in-doc-link">#</a> Age Verification
+					</h2>
+					<p>
+						Age verification controls the site entry gate for age-gated audiences. You can use the simple built-in
+						consent dialog or connect AgeVerif for stronger verification flows.
+					</p>
+
+					<h3 class="section-subheading">Configuration</h3>
+					<ol>
+						<li>
+							Go to <code>Admin &gt; Settings &gt; Compliance &gt; Age Gate</code>.
+						</li>
+						<li>
+							Choose the <strong>Site entry age gate</strong> driver:
+							<strong>Disabled</strong>, <strong>Built-in consent dialog</strong>,
+							<strong>AgeVerif client-side checker</strong>, or <strong>AgeVerif backend OAuth</strong>.
+						</li>
+						<li>
+							For the built-in dialog, set the <strong>Cancel redirect URL</strong> used when visitors decline or leave.
+						</li>
+						<li>
+							For the AgeVerif client-side checker, add your <strong>AgeVerif public key</strong>.
+							Optionally limit the allowed AgeVerif challenges, or leave the field empty to use all challenges enabled in AgeVerif.
+						</li>
+						<li>
+							For AgeVerif backend OAuth, add the <strong>OAuth client ID</strong> and
+							<strong>OAuth client secret</strong>, then add the admin-provided callback URL to your AgeVerif Webmaster dashboard.
+						</li>
+					</ol>
+
+					<h3 class="section-subheading">Backend OAuth Options</h3>
+					<ul>
+						<li>
+							<strong>Server-side country detection</strong>: choose <strong>None - require everyone</strong>,
+							<strong>Cloudflare CF-IPCountry header</strong>, or <strong>AbstractAPI IP Geolocation</strong>.
+							If you select AbstractAPI, paste your IP Geolocation key.
+						</li>
+						<li>
+							<strong>Require verification for</strong>: verify everyone, or only selected countries using ISO 3166-1 alpha-2 codes such as <code>GB</code>, <code>FR</code>, or <code>DE</code>.
+						</li>
+						<li>
+							<strong>Require verification when country cannot be detected</strong>: keep this enabled if visitors with unknown countries should still pass the age gate.
+						</li>
+						<li>
+							<strong>Minimum age</strong> and <strong>Access cookie lifetime</strong>: set the age requirement and how long successful verification is remembered.
+						</li>
+					</ul>
+
+					<div class="alert alert-info mt-3 small">
+						<p class="mb-0">
+							<i class="fa fa-info-circle"></i>
+							AgeVerif portal geolocation applies to the client-side checker. Server-side country detection is used by the backend OAuth driver.
+						</p>
+					</div>
+				</section><!--//section-->
+
+				<section class="docs-section" id="media-moderation">
+					<h2 class="section-heading">
+						<a href="#media-moderation" class="link-primary fw-light no-underline in-doc-link">#</a> Media Moderation
+					</h2>
+					<p>
+						Media moderation lets administrators scan uploaded images and videos for policy
+						compliance. Configure it from
+						<code>Admin &gt; Settings &gt; Compliance &gt; Media moderation</code>.
+					</p>
+
+					<h3 class="section-subheading">Setup</h3>
+					<ol>
+						<li>Enable media moderation.</li>
+						<li>Select <strong>Sightengine</strong> as the provider.</li>
+						<li>Enter your Sightengine API user and API secret.</li>
+						<li>Choose the signals, review threshold, and violation threshold.</li>
+						<li>If scanning videos, enable video moderation and choose Automatic, Synchronous, or Asynchronous processing.</li>
+					</ol>
+					<p>
+						Asynchronous video checks require the site to be publicly reachable over HTTPS so
+						provider callbacks can reach it. The scheduler also checks delayed callbacks every
+						15 minutes.
+					</p>
+
+					<h3 class="section-subheading">Starting a Scan</h3>
+					<p>
+						Go to <strong>AI Scans</strong> and start a new scan. The dialog shows an estimate
+						before the scan starts.
+					</p>
+					<ul>
+						<li>Select sources such as posts, stories, reels, messages, or standalone attachments.</li>
+						<li>Select images, videos, or both.</li>
+						<li>Set maximum items and maximum provider operations.</li>
+						<li>Review the estimated files and remaining daily/monthly operation budgets.</li>
+					</ul>
+					<p>
+						Unchanged media reuses compatible previous results by default, which avoids extra
+						paid provider operations. Force a rescan only when needed.
+					</p>
+
+					<h3 class="section-subheading">Reviewing Results</h3>
+					<p>
+						The moderation area has separate workflows:
+					</p>
+					<ul>
+						<li><strong>User Reports</strong> are reports submitted by users.</li>
+						<li><strong>AI Scans</strong> are automated scan runs.</li>
+						<li><strong>Media Review</strong> contains automated results that need administrator attention.</li>
+					</ul>
+					<p>
+						Automated scan results do not create user reports. Administrators can dismiss a
+						result, confirm a violation, delete only the affected media attachment, or delete
+						the full parent content. Deleting parent content is the broader action and should
+						be used carefully.
+					</p>
+					<p>
+						Review pages also show media previews, related content links, provider details,
+						normalized scores, errors, and readable provider JSON where available.
+					</p>
+				</section><!--//section-->
+
+
+				<section class="docs-section" id="translations">
+					<h2 class="section-heading">
+						<a href="#translations" class="link-primary fw-light no-underline in-doc-link">#</a> Localization
+					</h2>
+					<p>
+						To translate your site into another language, make a copy of the default
+						<code>en.json</code> file found in the <code>lang</code> folder and modify
+						it as needed.
+					</p>
+					<ul>
+						<li>
+							The JSON language file must use an ISO code, e.g. <code>es.json</code>,
+							<code>ro.json</code>, or <code>en.json</code>.
+						</li>
+						<li>
+							If you need to overwrite validation messages or other library strings,
+							copy the <code>en</code> folder (and its files) and rename it to your new
+							language code.
+						</li>
+					</ul>
+
+					<div class="alert alert-info mt-3 small">
+						<p>
+							<i class="fa fa-info-circle"></i> Notes
+						</p>
+						<ul class="mb-0">
+							<li class="py-1">While not strictly required, installing the
+								<code>php-intl</code> extension can improve localization and help prevent
+								issues with custom or uncommon languages.</li>
+							<li>If the language file json file syntax is incorrect, it might render into 500 error over the website. You can check if it's valid using a JSON validator - <a href="https://jsonformatter.curiousconcept.com/" target="_blank" rel="nofollow">sample one</a>.</li>
+						</ul>
+					</div><!--//alert-->
+				</section><!--//docs-section-->
+
+
+			</article><!--//docs-article-->
+
+			<!--//article (END #configuration)-->
+
+
+			<!-- ===============================
+                 Admin Panel
+            ================================ -->
+			<article class="docs-article" id="admin">
+				<header class="docs-header">
+					<h1 class="docs-heading">Admin Panel</h1>
+				</header>
+
+				<!-- ===== General Info & Adding New Users ===== -->
+				<section class="docs-section" id="admin-panel-intro">
+					<p>
+						If everything went fine, you can access the Admin panel at
+						<code>http://your-domain.com/admin</code>. The initial admin credentials
+						were set during installation/user creation.
+					</p>
+					<p>
+						After setting up your main admin account, you can manage roles and
+						create other admin users within the admin panel.
+					</p>
+					<p>
+						If you lose access to your admin account, you can reset the user password
+						or create another user with admin privileges via the following command
+						or SQL query:
+					</p>
+					<ul>
+						<li>You can run this command, over CLI <code>php artisan make-admin user@example.com</code>.</li>
+						<li>Or run the <a href="https://pastebin.com/Ey5C1Rha" rel="nofollow" target="_blank">following queries</a> onto your database manually (EG: Via PHPMyAdmin).</li>
+					</ul>
+
+					<p>Using the admin panel, you can now continue with setting up the rest of settings for your instance, like branding elements, colors, taxes and more.</p>
+				</section><!--//section-->
+
+			</article><!--//docs-article-->
+
+			<!--//article-->
+
+
+			<!-- ===============================
+                 Update
+            ================================ -->
+			<article class="docs-article" id="update">
+				<header class="docs-header">
+					<h1 class="docs-heading">How to Update</h1>
+				</header>
+
+
+				<section class="docs-section">
+
+					<div class="alert alert-primary">
+						Before updating, make a complete backup of your website files and database.
+					</div>
+					<div class="alert alert-primary">
+						If you've made any modifications to the software’s files, your changes will be lost.
+					</div>
+
+					<p>Whenever new major updates are available, you will be notified via Envato. When notified, head over your Envato Downloads area and download the latest <code>.zip</code> archive.</p>
+					<p>Use the complete package for the same release, including its <code>vendor</code> folder and compiled assets. No Composer or Node build is needed on the server. Log in as an administrator, then:</p>
+
+					<ol>
+						<li>
+							Keep a copy of your existing <code>.env</code>, uploads, custom branding/CSS, and <code>storage/app/installed</code>.
+						</li>
+						<li>
+							Use your host/control panel to close public access during file replacement. Pause cron and configured workers, and wait for running work to finish.
+						</li>
+						<li>
+							Select PHP 8.3+ with the required extensions for the website, CLI/cron, spawned processes, and workers <strong>before replacing application files or <code>vendor</code></strong>. The new package cannot start on PHP 8.2.
+						</li>
+						<li>
+							While public access remains closed, delete the generated <code>*.php</code> files inside <code>bootstrap/cache</code> using your file manager. Keep the directory and its <code>.gitignore</code> file; old caches can prevent the new version from starting.
+						</li>
+						<li>
+							Upload the <code>.zip</code>, onto your server and extract it.
+						</li>
+						<li>Copy over (<i>overwrite</i>) the contents of
+							<code>Script</code> folder into your website folder.</li>
+						<li>
+							Restore your existing <code>.env</code> without changing <code>APP_KEY</code>; preserve your uploads, branding, and installed marker.
+						</li>
+						<li>
+							Allow administrator access to <code>https://example.com/admin/update</code> (using your website's URL) and complete the update wizard. Keep public access closed if any step fails, correct the reported issue, and retry.
+						</li>
+						<li>
+							After a successful update, restart configured workers using PHP 8.3+, resume cron, and reopen public access through your hosting controls.
+						</li>
+					</ol>
+
+
+					<div class="alert alert-info mt-3 small">
+						<p><i class="fa fa-info-circle mr-1"></i> <strong>Common Issues</strong></p>
+						<!--						<p class="mb-2">Common update issues include:</p>-->
+						<ul class="mb-2">
+							<li class="py-1">Incomplete update &mdash; complete the update step at <code>/admin/update</code>, including releases without database changes.</li>
+							<li class="py-1">PHP/platform errors &mdash; confirm PHP 8.3+ and the required extensions in both the website and CLI/cron/worker runtimes. Check your host’s error log if the app cannot start.</li>
+							<li class="py-1">Missing/incorrect <code>.env</code> file after the update.</li>
+							<li class="py-1">Incompletely uploaded <code>vendor</code> folder - Rename old one and re-add the new one.</li>
+							<li class="py-1">Missing <code>storage/app/installed</code> file (you may see the installer again after update).
+							</li>
+						</ul>
+						<p class="mb-0">
+							You can check your server logs or the app logs in <code>storage/logs/laravel.log</code>
+							for any errors.
+						</p>
+					</div><!--//alert-->
+				</section><!--//docs-section-->
+			</article><!--//docs-article-->
+
+			<!--//article-->
+
+
+			<!-- ===============================
+                 FAQ
+            ================================ -->
+			<article class="docs-article" id="faq">
+				<header class="docs-header">
+					<h1 class="docs-heading">Frequently Asked Questions</h1>
+				</header>
+
+				<section class="docs-section" id="faq-list">
+					<ul class="mt-4">
+						<!-- Q1 -->
+						<li class="pb-4">
+							<div class="mb-3 fw-bold mb-1">
+								I have a support inquiry, a question or a problem, how can I contact you?
+							</div>
+							<div class="text-muted">
+								You can contact us by sending us a private message over our
+								<a href="https://codecanyon.net/user/ic0de" target="_blank" rel="nofollow" class="text-primary mb-3 fw-bold">
+									Codecanyon profile
+								</a>.
+							</div>
+						</li>
+
+						<!-- Q2 -->
+						<li class="pb-4">
+							<div class="mb-3 fw-bold mb-1">
+								What hosting do you recommend?
+							</div>
+							<div class="text-muted">
+								We recommend using
+								<a href="https://m.do.co/c/dec4efd6a4d7" target="_blank" rel="nofollow" class="text-primary mb-3 fw-bold">
+									DigitalOcean
+								</a>, as they offer great performance and flexibility at an affordable price.
+							</div>
+						</li>
+
+						<!-- Q3 -->
+						<li class="pb-4">
+							<div class="mb-3 fw-bold mb-1">
+								Is installation included in the price?
+							</div>
+							<div class="text-muted">
+								No, installation is not included. We offer installation services for an
+								extra fee, for which you can send us a message.
+							</div>
+						</li>
+
+						<!-- Q4 -->
+						<li class="pb-4">
+							<div class="mb-3 fw-bold mb-1">
+								My website returns a Not Found message, why?
+							</div>
+							<div class="text-muted">
+								Please ensure that you have <code>mod_rewrite</code> enabled on your server.
+							</div>
+						</li>
+
+						<!-- Q5 (500-on-install) -->
+						<li class="pb-4 faq-link" id="500-on-install" data-href="500-on-install">
+							<div class="mb-3 fw-bold">
+								<a href="#500-on-install" class="link-primary fw-light no-underline in-doc-link extra-scroll-nav" >#</a> I have uploaded my files but get a 500 error. Why?
+							</div>
+							<div class="text-muted">
+								This usually happens due to a couple of reasons:
+								<ul>
+									<li>When uploading the script files via FTP,
+										and your operating system is skipping hidden files, including
+										<code>.env</code>. Re-upload that file, plus any other hidden files
+										(like <code>.htaccess</code>), or upload the entire .zip onto the server
+										and extract it there</li>
+									<li>It can also happen when moving files around in cPanel's File Manager. Make sure to go to
+										<code>Settings &gt; Preferences</code> and check <code>Show hidden Files (dotfiles)</code> so that hidden files are selectable.</li>
+									<li>Confirm the website uses PHP 8.3+; an older PHP version cannot start the supplied package.</li>
+									<li>Another cause could be a missing PHP extension. Check
+										<code>storage/logs/laravel.log</code> for the exact error or missing extension.</li>
+								</ul>
+							</div>
+						</li>
+
+						<!-- Q6 (homepage-edit) -->
+						<li class="pb-4" id="homepage-edit" data-href="homepage-edit">
+							<p class="mb-3 fw-bold mb-1 faq-link">
+								<a href="#homepage-edit" class="link-primary fw-light no-underline in-doc-link extra-scroll-nav" >#</a> How can I edit my homepage?
+							</p>
+							<div class="text-muted">
+								<p class="mb-1">
+									Generally, each page—including the homepage—has the following structure:
+								</p>
+								<ol>
+									<li>Controllers are located in the <code>app/Http/Controllers</code> folder.</li>
+									<li>Views (<i>the HTML</i>) are located <code>resources/views/page.blade.php</code> path.</li>
+									<li>Javascript code is located at <code>public/js/pages/page.js</code> path.</li>
+									<li>CSS code is located at <code>public/css/pages/page.css</code> path.</li>
+								</ol>
+								<p class="mb-1 mt-1">
+									So, for the homepage specifically, you might find files like
+									<code>home.css, home.js, home.blade.php</code>, etc. You’ll need to back up and replace any of the modified files after each update
+								</p>
+								<p>You can handle most of the branding elements out of the admin, as for the text/strings, you can simply change them out of the translation files.</p>
+							</div>
+						</li>
+
+						<!-- Q8 (custom-maintenance) -->
+						<li class="pb-4" id="custom-maintenance" data-href="custom-maintenance">
+							<p class="mb-3 fw-bold mb-1 faq-link">
+								<a href="#custom-maintenance" class="link-primary fw-light no-underline in-doc-link extra-scroll-nav" >#</a> How can I update my custom modified version of the script?
+							</p>
+							<div class="text-muted">
+								<p class="mb-1">
+									We recommend the following workflow for maintaining custom versions:
+								</p>
+								<ol>
+									<li>Create your own <em class="fw-bold">private</em> repository. Not using a <em class="fw-bold">private</em> will get the repo auto-taken down.</li>
+									<li>Host your custom code changes on a separate branch.</li>
+									<li>Pull or merge new updates from the main branch.</li>
+									<li>Resolve any conflicts if necessary.</li>
+									<li>Release your (<i>custom</i>) updated version of the script.</li>
+									<li>Use the <a href="#update">How to update</a> guide for applying final changes.</li>
+								</ol>
+							</div>
+						</li>
+
+						<!-- Q7 (pwa-icons) -->
+						<li class="pb-4" id="pwa-icons" data-href="pwa-icons">
+							<p class="mb-3 fw-bold mb-1 faq-link">
+								<a href="#pwa-icons" class="link-primary fw-light no-underline in-doc-link extra-scroll-nav" >#</a> How can I change the PWA app icons?
+							</p>
+							<div class="text-muted">
+								<p class="mb-1">
+									PWA can be configured from <strong>Admin &gt; Settings &gt; General &gt;
+									PWA</strong>.
+								</p>
+								<p class="mb-1">
+									To override the generated app icon and splash screen assets, replace the
+									files in <code>assets/pwa/generated</code>, then clear your browser cache.
+								</p>
+							</div>
+						</li>
+
+						<!-- Q8 (manual-vapid-keys) -->
+						<li class="pb-4" id="manual-vapid-keys" data-href="manual-vapid-keys">
+							<p class="mb-3 fw-bold mb-1 faq-link">
+								<a href="#manual-vapid-keys" class="link-primary fw-light no-underline in-doc-link extra-scroll-nav" >#</a> How can I generate VAPID keys manually?
+							</p>
+							<div class="text-muted">
+								<p class="mb-1">
+									If the <strong>Generate VAPID keys</strong> button fails, generate a key
+									pair on your own computer with <code>npx web-push
+									generate-vapid-keys --json</code>.
+								</p>
+								<p class="mb-1">
+									If needed, install it first with <code>npm install -g web-push</code>,
+									then run <code>web-push generate-vapid-keys --json</code>. Copy the
+									<code>publicKey</code> and <code>privateKey</code> into
+									<code>Admin &gt; Settings &gt; Notifications &gt; Web Push</code> and save.
+								</p>
+							</div>
+						</li>
+
+
+						<!-- Q9 (assets local storage) -->
+						<li class="pb-4">
+							<div class="mb-3 fw-bold mb-1">
+								Assets are not uploading or displaying when using local storage. Why?
+							</div>
+							<div class="text-muted">
+								First, check whether
+								<code>Admin &gt; Settings &gt; Site url</code> has an invalid value.
+								Next, confirm the storage symlink is active. If not, re-create it by:
+								<ol>
+									<li><code>rm -rf public/storage</code></li>
+									<li><code>ln -s storage/app/public public/storage</code></li>
+								</ol>
+							</div>
+						</li>
+
+						<!-- Q10 (500-on-storage-update) -->
+						<li class="pb-4 faq-link" id="500-on-storage-update" data-href="500-on-storage-update">
+							<div class="mb-3 fw-bold mb-1">
+								<a href="#500-on-storage-update" class="link-primary fw-light no-underline in-doc-link extra-scroll-nav" >#</a> I’m getting a 500 error after changing the file storage driver. Why?
+							</div>
+							<div class="text-muted">
+								This typically happens if the storage driver credentials are incorrect.
+								If you can’t access the admin panel, reset the driver via a DB query:
+								<code>UPDATE settings SET value='public' WHERE id=95;</code>
+							</div>
+						</li>
+
+						<!-- Q11 (file-upload-limits) -->
+						<li class="pb-4 faq-link" id="file-upload-limits" data-href="file-upload-limits">
+							<div class="mb-3 fw-bold mb-1">
+								<a href="#file-upload-limits" class="link-primary fw-light no-underline in-doc-link extra-scroll-nav" >#</a> I am having issues with uploading large files. What can I do?
+							</div>
+							<div class="text-muted">
+								This is usually related to server/web-server/PHP limits. You can tweak:
+							</div>
+							<ul class="my-1">
+								<li><code>Admin &gt; Settings &gt; Media &gt; Max file uploads size</code></li>
+								<li><code>Admin &gt; Settings &gt; Media &gt; Chunked uploads</code></li>
+							</ul>
+							<div class="text-muted">
+								If you still have issues,
+								<a href="https://pastebin.com/gM92APWv" target="_blank" rel="noopener">
+									these PHP settings
+								</a>
+								might help, but other firewall or server configurations can also affect uploads.
+							</div>
+						</li>
+
+						<!-- Q11 (file-upload-limits) -->
+						<li class="pb-4 faq-link" id="cloudflare-upload-limits" data-href="file-upload-limits">
+							<div class="mb-3 fw-bold mb-1">
+								<a href="#file-upload-limits" class="link-primary fw-light no-underline in-doc-link extra-scroll-nav" >#</a> I am having issues with file uploads when CloudFlare is active
+							</div>
+							<div class="text-muted">
+								Generally speaking, if using (the free tier of) Cloudflare DNS, there are a few issues that might arise:
+							</div>
+							<ul class="my-1">
+								<li>Max file upload of 100MB</li>
+								<li>Max connection timeout of 100s</li>
+							</ul>
+							<div class="text-muted">
+								In order to bypass the first one, you can simply enable <code>Chunked uploads</code>, while for the second one, you need to either purchase a premium CF account, or use <a href="#coconut-driver">Coconut</a> encoding, as most likely, you are hitting this issue during videos encoding process, on the file upload module.
+							</div>
+						</li>
+
+
+						<!-- Q12 (ffmpeg-troubleshooting) -->
+						<li class="pb-4 faq-link" id="ffmpeg-troubleshooting" data-href="ffmpeg-troubleshooting">
+							<div class="mb-3 fw-bold mb-1">
+								<a href="#ffmpeg-troubleshooting" class="link-primary fw-light no-underline in-doc-link extra-scroll-nav" >#</a> I'm having issues with ffmpeg-encoded videos. Why?
+							</div>
+							<div class="text-muted mb-1">
+								This often stems from the server/web-server or the FFMpeg build.
+								Possible causes range from missing encoders to memory errors.
+								The <code>storage/logs/laravel.log</code> and <code>ffmpeg.log</code> files usually shows the actual error.
+							</div>
+							<div class="text-muted">
+								If it's audio-encoder or memory-related, try adjusting:
+							</div>
+							<ul class="my-1">
+								<li><code>Admin &gt; Settings &gt; Media &gt; FFMpeg video conversion quality preset</code></li>
+								<li><code>Admin &gt; Settings &gt; Media &gt; FFMPEG Audio encoder</code></li>
+							</ul>
+							<div class="text-muted">
+								If problems persist, you may need to reconfigure server settings or
+								upgrade the FFMpeg build.
+							</div>
+						</li>
+
+						<!-- Q13 (queue-troubleshooting) -->
+						<li class="pb-4 faq-link" id="queue-troubleshooting" data-href="queue-troubleshooting">
+							<div class="mb-3 fw-bold mb-1">
+								<a href="#queue-troubleshooting" class="link-primary fw-light no-underline in-doc-link extra-scroll-nav" >#</a> Queue jobs are not running. What should I check?
+							</div>
+							<div class="text-muted mb-1">
+								First, open <code>Admin &gt; Settings &gt; Runtime &gt; Queue</code> and run the queue test.
+							</div>
+							<ul class="my-1">
+								<li>For worker mode, copy the worker command from the admin panel and keep it running with Supervisor, systemd, or another process manager.</li>
+								<li>For Redis or SQS, remember that the remote service stores jobs only. Your app still needs a worker to execute them.</li>
+								<li>For spawned mode, confirm your host allows PHP CLI process spawning. Spawned and worker commands must use PHP 8.3+ with the required extensions, even if the website already uses it.</li>
+								<li>On shared hosting, use inline mode or a cron worker with <code>--stop-when-empty</code>.</li>
+							</ul>
+						</li>
+
+						<!-- Q14 (media-moderation-troubleshooting) -->
+						<li class="pb-4 faq-link" id="media-moderation-troubleshooting" data-href="media-moderation-troubleshooting">
+							<div class="mb-3 fw-bold mb-1">
+								<a href="#media-moderation-troubleshooting" class="link-primary fw-light no-underline in-doc-link extra-scroll-nav" >#</a> Media moderation scans are stuck or failing. Why?
+							</div>
+							<div class="text-muted mb-1">
+								Check <code>Admin &gt; Settings &gt; Compliance &gt; Media moderation</code> first.
+							</div>
+							<ul class="my-1">
+								<li>Confirm moderation is enabled and the Sightengine API user/secret are correct.</li>
+								<li>Check the scan estimate and make sure daily or monthly operation budgets are not exhausted.</li>
+								<li>For larger scans, use queue worker mode.</li>
+								<li>For asynchronous video checks, the site must be publicly reachable over HTTPS.</li>
+							</ul>
+						</li>
+
+						<!-- Q13 (demo-test-payments) -->
+						<li class="pb-4 faq-link" id="demo-test-payments" data-href="demo-test-payments">
+							<div class="mb-3 fw-bold mb-1">
+								<a href="#demo-test-payments" class="link-primary fw-light no-underline in-doc-link extra-scroll-nav" >#</a> How do I test payments on the demo website?
+							</div>
+							<div class="text-muted">
+								Depending on your chosen payment provider, these test credentials can be used:
+								<ul>
+									<li>
+										<strong>Stripe</strong>:
+										<br>Card: 4242 4242 4242 4242
+										<br>Date: Any future date
+										<br>CVC: 123
+									</li>
+									<li>
+										<strong>PayPal</strong>:
+										<br>Email: sb-mzdi86428457@business.example.com
+										<br>Password: Dz1d_EP/
+									</li>
+									<li>
+										<strong>CCBill</strong>:
+										<br>VISA: 4111111111111111
+										<br>MasterCard: 5105105105105100
+										<br>Discover: 6011111111111117
+										<br>CVV: 300
+									</li>
+									<li>
+										<strong>Verotel</strong>:
+										<br>Card: 9999996967336390
+										<br>Date: Any future date
+										<br>CVV: 300
+									</li>
+								</ul>
+							</div>
+						</li>
+					</ul>
+				</section><!--//docs-section-->
+			</article><!--//docs-article-->
+
+			<!--//article-->
+
+
+			<!-- ==============================
+                 Footer Example
+            =============================== -->
+			<footer class="footer">
+				<div class="container text-center py-5">
+					<small class="copyright">
+						© <script>document.write(new Date().getFullYear())</script> <a href="https://qdev.tech" target="_blank" class="no-underline">Qdev Techs</a> - All rights reserved.
+					</small>
+					<ul class="social-list list-unstyled pt-4 mb-0">
+						<li class="list-inline-item">
+							<a href="https://github.com/theqdev">
+								<i class="fa-brands fa-github fa-fw"></i>
+							</a>
+						</li>
+						<li class="list-inline-item">
+							<a href="https://x.com/Qwebdev">
+								<i class="fa-brands fa-x-twitter fa-fw"></i>
+							</a>
+						</li>
+						<li class="list-inline-item">
+							<a href="https://www.facebook.com/qwebdev">
+								<i class="fa-brands fa-facebook-f fa-fw"></i>
+							</a>
+						</li>
+					</ul><!--//social-list-->
+				</div>
+			</footer>
+
+		</div><!--//container-->
+	</div><!--//docs-content-->
+
+	<!--	old-->
+
+</div><!--//docs-wrapper-->
+
+
+<!-- Javascript -->
+<script src="assets/plugins/popper.min.js"></script>
+<script src="assets/plugins/bootstrap/js/bootstrap.min.js"></script>
+
+
+<!-- Page Specific JS -->
+<script src="assets/plugins/smoothscroll.min.js"></script>
+<script src="assets/plugins/highlight/highlight.min.js"></script>
+<script src="assets/js/highlight-custom.js"></script>
+<script src="assets/plugins/simplelightbox/simple-lightbox.min.js"></script>
+<script src="assets/plugins/gumshoe/gumshoe.polyfills.min.js"></script>
+<script src="assets/js/docs.js"></script>
+
+<script src="assets/js/fuse.min.js"></script>
+<script src="assets/js/search.js"></script>
+</body>
+</html> 

@@ -1,0 +1,250 @@
+/*
+ * Settings pages. Layout, spacing, borders, surfaces, type and colours are Bootstrap utilities in the
+ * markup (docs/settings-ui.md). This file keeps only what utilities cannot express: the card surface
+ * of stats and list tables, states and transitions, separators between siblings, list-table column
+ * templates and third-party widgets.
+ */
+
+.settings-content{
+    --bs-border-color:var(--ui-border-subtle);
+    min-width:0;
+}
+
+@media (max-width:767.98px){
+    .settings-content{
+        border:none!important;
+    }
+}
+
+/* Status rows (list-group-flush): the last row ends flush with its section. */
+.onboarding-row:last-child{
+    padding-bottom:0!important;
+}
+
+/* Centres the 20px status icon on the row title's 24px line. */
+.onboarding-row-icon{
+    block-size:1.5rem;
+}
+
+/* Admin-written instructions can end with their own paragraph margin. */
+.onboarding-instructions > :last-child{
+    margin-bottom:0;
+}
+
+[dir="rtl"] .onboarding-back-icon{
+    transform:scaleX(-1);
+}
+
+/* Touch targets for row actions and consent checkboxes. */
+@media (pointer:coarse){
+    .onboarding-row-action{
+        min-height:44px;
+    }
+
+    .settings-consent .form-check-label{
+        min-height:2.75rem;
+    }
+}
+
+/* Panel (elements.settings.panel): the caret turns when the panel opens. */
+.settings-panel-caret{
+    transition:transform .15s ease;
+}
+
+.settings-panel-header[aria-expanded="true"] .settings-panel-caret{
+    transform:rotate(180deg);
+}
+
+/* Keyboard focus only; Bootstrap's .focus-ring also shows after a mouse click. */
+.settings-panel-header:focus-visible,
+.settings-segmented-item:focus-visible{
+    box-shadow:0 0 0 .25rem var(--bs-focus-ring-color);
+}
+
+/* Status pill (elements.settings.status-pill): the leading dot. */
+.settings-status-pill::before{
+    content:"";
+    flex:none;
+    width:.375rem;
+    height:.375rem;
+    border-radius:50%;
+    background:currentColor;
+}
+
+/* Stats strips and list tables sit on the card surface like .card: white in light mode, raised in dark
+   mode. No Bootstrap background utility has this colour in both modes. */
+.settings-stats,
+.settings-ledger{
+    background:var(--app-surface);
+}
+
+/* Stats strip (elements.settings.stat-tile): separators between tiles; four tiles wrap to two rows on phones. */
+.settings-stat + .settings-stat{
+    border-inline-start:var(--bs-border-width) solid var(--bs-border-color);
+}
+
+@media (max-width:575.98px){
+    .settings-stat:nth-child(3){
+        border-inline-start:0;
+    }
+
+    .settings-stat:nth-child(n+3){
+        border-top:var(--bs-border-width) solid var(--bs-border-color);
+    }
+}
+
+/* Segmented tabs (elements.settings.segmented-tabs): tab colours and the raised active tab. */
+.settings-segmented-item{
+    color:var(--app-muted);
+    transition:background-color .12s ease, color .12s ease;
+}
+
+.settings-segmented-item:hover,
+.settings-segmented-item.active{
+    color:var(--app-heading);
+}
+
+.settings-segmented-item.active{
+    background:var(--app-surface);
+    box-shadow:0 1px 2px rgba(16,24,40,.08);
+}
+
+[data-bs-theme="dark"] .settings-segmented-item.active{
+    box-shadow:0 1px 2px rgba(0,0,0,.45);
+}
+
+/* List tables (Payments, Subscriptions, Referrals, Release forms): row hover and column templates. */
+.settings-ledger-row{
+    transition:background-color .12s ease;
+}
+
+.settings-ledger-row:hover{
+    background:rgba(var(--theme-primary-rgb), .03);
+}
+
+/* Linked names turn the brand colour on hover, over their text-body-* utility. */
+.settings-ledger-link:hover{
+    color:var(--theme-primary)!important;
+}
+
+.settings-payments-grid,
+.settings-subscriptions-grid,
+.settings-release-forms-grid{
+    grid-template-columns:minmax(0, 1fr) auto 2.25rem;
+}
+
+.settings-referrals-grid{
+    grid-template-columns:minmax(0, 1fr) auto;
+}
+
+@media (min-width:768px){
+    .settings-payments-grid{
+        grid-template-columns:minmax(0, 1fr) 6.25rem 6.75rem 6.25rem 2.25rem;
+    }
+
+    .settings-subscriptions-grid{
+        grid-template-columns:minmax(0, 1fr) 6.75rem 7.25rem 6.25rem 2.25rem;
+    }
+
+    .settings-referrals-grid{
+        grid-template-columns:minmax(0, 1fr) 7rem 6.25rem;
+    }
+
+    .settings-release-forms-grid{
+        grid-template-columns:minmax(0, 1fr) 6.75rem 6.25rem 5.25rem 2.25rem;
+    }
+}
+
+/* The arrows point diagonally: money in from the top right, money out to the top right. */
+.settings-ledger-icon.is-incoming svg,
+.settings-ledger-icon.is-outgoing svg{
+    transform:rotate(45deg);
+}
+
+/* Row details are joined with a middle dot. */
+.settings-ledger-meta-part::before{
+    content:"·";
+    margin:0 .3rem;
+}
+
+.settings-ledger-meta > .settings-ledger-meta-part:first-child::before{
+    content:none;
+}
+
+.settings-ledger-footer .app-pagination-wrapper{
+    width:auto;
+    padding:0;
+}
+
+/* Upload box (elements.settings.upload-dropzone). */
+.settings-upload-dropzone{
+    --bs-border-style:dashed;
+}
+
+/* Dropzone previews in the verification form (third-party markup). */
+.verify-form .dropzone{
+    min-height:auto!important;
+}
+
+.verify-form .dropzone .dz-preview{
+    min-height:unset;
+}
+
+.verify-form .dropzone .dz-preview.dz-image-preview{
+    background:transparent!important;
+}
+
+.verify-form .dropzone .dz-preview:hover .dz-image img{
+    filter:blur(2px)!important;
+}
+
+/* repo-standards-ignore-next-line RS-CSS-001: third-party markup (Dropzone's preview template) */
+.dz-filename{
+    display:none;
+}
+
+.CodeMirror,
+.CodeMirror-scroll{
+    min-height:100px;
+}
+
+/* Avatar/cover editor (elements.settings.profile-asset-editor): actions show on hover or keyboard
+   focus and stay visible on touch screens. */
+.profile-cover-bg .actions-holder,
+.avatar-holder .actions-holder{
+    opacity:0;
+    transition:opacity .15s ease;
+}
+
+.profile-cover-bg:hover .actions-holder,
+.profile-cover-bg:focus-within .actions-holder,
+.avatar-holder:hover .actions-holder,
+.avatar-holder:focus-within .actions-holder{
+    opacity:1;
+}
+
+@media (hover:none){
+    .profile-cover-bg .actions-holder,
+    .avatar-holder .actions-holder{
+        opacity:1;
+    }
+}
+
+/* Upload in progress (profile.js adds .loading): the image blurs under a moving shimmer. */
+.profile-cover-bg.loading .card-img-top,
+.avatar-holder.loading .card-img-top{
+    filter:blur(6px) brightness(.95);
+    transition:filter .25s ease;
+}
+
+.profile-asset-loading .shimmer{
+    background:linear-gradient(110deg, rgba(255,255,255,.15) 25%, rgba(255,255,255,.45) 37%, rgba(255,255,255,.15) 63%);
+    background-size:200% 100%;
+    animation:shimmer 1.2s linear infinite;
+}
+
+@keyframes shimmer{
+    to{
+        background-position:-200% 0;
+    }
+}

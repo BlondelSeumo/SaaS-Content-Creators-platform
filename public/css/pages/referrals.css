@@ -1,0 +1,27 @@
+.avatar{
+    overflow: hidden;
+    outline-offset: -2px;
+    width:36px;
+    height:36px;
+}
+
+.settings-referral-link{
+    border:1px solid var(--app-border);
+    background:var(--app-surface);
+}
+
+.settings-referral-link-title{
+    color:var(--app-heading);
+    font-size:.9375rem;
+}
+
+.settings-referral-link-copy{
+    margin:.25rem 0 .75rem;
+    color:var(--app-muted);
+    font-size:.8125rem;
+}
+
+.settings-referral-link .form-control{
+    margin:0;
+    font-variant-numeric:tabular-nums;
+}

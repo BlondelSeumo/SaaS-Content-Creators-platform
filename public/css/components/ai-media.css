@@ -1,0 +1,30 @@
+/* The theme uppercases every .btn; the dialog's remaining buttons read as form choices, like the composer's own. */
+#ai-media-dialog .btn {
+    text-transform: none;
+    letter-spacing: normal;
+}
+
+/* Toolbar options are the app's toolbar pills (.h-pill-primary in resources/sass/generic.scss), so hover matches the
+   post composer. Bootstrap's .btn-check states only reach .btn, so a chosen, focused or unavailable radio option is
+   styled here; a chosen option and the open "Add photo" toggle look like an active pill. */
+#ai-media-dialog .ai-media-option {
+    border: 0;
+    background: none;
+    color: inherit;
+}
+
+#ai-media-dialog .btn-check:checked + .ai-media-option,
+#ai-media-dialog .ai-media-option.active {
+    background-color: rgba(var(--theme-primary-rgb), .11);
+    color: hsl(from var(--theme-primary) h s calc(l + 15));
+}
+
+#ai-media-dialog .btn-check:focus-visible + .ai-media-option {
+    outline: 2px solid var(--theme-primary);
+    outline-offset: 2px;
+}
+
+#ai-media-dialog .btn-check:disabled + .ai-media-option {
+    opacity: .55;
+    pointer-events: none;
+}

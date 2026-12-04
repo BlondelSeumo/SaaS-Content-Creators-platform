@@ -1,0 +1,28 @@
+<?xml version="1.0"?>
+<ruleset name="JustFans"
+         xmlns="http://pmd.sf.net/ruleset/1.0.0"
+         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://pmd.sf.net/ruleset/1.0.0 http://pmd.sf.net/ruleset_xml_schema.xsd">
+    <description>
+        Complexity, method length, and a few error-prone patterns. Used by
+        `php artisan code:check php mess` (whole app) and the PHP / PHPMD pull
+        request check (tools/repo-standards/phpmd-diff.php), which reports only
+        what a branch introduces. Style rules such as StaticAccess are left out
+        because they flag ordinary Laravel facade and Eloquent usage.
+    </description>
+
+    <rule ref="rulesets/codesize.xml/CyclomaticComplexity">
+        <properties>
+            <property name="reportLevel" value="10"/>
+        </properties>
+    </rule>
+    <rule ref="rulesets/codesize.xml/ExcessiveMethodLength">
+        <properties>
+            <property name="minimum" value="100"/>
+        </properties>
+    </rule>
+    <rule ref="rulesets/cleancode.xml/DuplicatedArrayKey"/>
+    <rule ref="rulesets/cleancode.xml/ErrorControlOperator"/>
+    <rule ref="rulesets/design.xml/EmptyCatchBlock"/>
+    <rule ref="rulesets/unusedcode.xml/UnusedLocalVariable"/>
+</ruleset>
