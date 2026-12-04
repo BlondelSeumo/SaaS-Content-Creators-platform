@@ -1,4 +1,4 @@
-## JustFans - Premium Content Creators SaaS platform
+## Content Creators SaaS platform
 
 #### About
 
@@ -225,4 +225,4 @@ Send us a message over https://blondelseumo.github.io/contact.html
 
 <hr>
 
-Qdev Techs SRL - All rights reserved.
+@BlondelSeumo - Learning is a process.
